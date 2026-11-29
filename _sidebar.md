@@ -18,6 +18,7 @@
   - [Burdens](/text/playing/burdens.md)
   - [Anchors](/text/playing/anchors.md)
   - [Bindings](/text/playing/bindings.md)
+  - [Changes](/text/playing/changes.md)
 
 - Plays
   - [About](/text/plays/about.md)
