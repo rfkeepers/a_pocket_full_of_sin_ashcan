@@ -1,6 +1,6 @@
 # Time outside the pocket
 
-In between their brief seances within pocket reality, the players' characters try to spend their time as any other person would: simply living. They have duties to attend, chores to manage, mouths to feed, and troubles to skirt around. Then again, that simplicity itself is a fancy. Can they possibly separate themselves from the work? Each visit to that psychic space leaves them with some new ache. If not a pained memory or a hollow space once fleetingly filled with joy, then the stains of iniquity- that very accumulation for which their clients hire them, as transitive repositories, as human cups into which the well to do can drain out the evils that plague the people they actually care for.
+In between their brief seances within pocket reality, the players' characters spend their time as any other person would: simply living. They have duties to attend, chores to manage, mouths to feed, and troubles to skirt around. Then again, that simplicity itself is a fancy. Can they possibly separate themselves from the work? Each visit to that psychic space leaves them with some new ache. If not a pained memory or a hollow space once fleetingly filled with joy, then the stains of iniquity- that very accumulation for which their clients hire them, as transitive repositories, as human cups into which the well to do can drain out the evils that plague the people they actually care for.
 
 Enter these characters back into their home each day, burdened with a new weariness plainly visible from the distance in their clouded gazes, afflicted by another terror made audible by their barking howls throughout the night. The dream of a calm and happy life might well be a place inside their own pocket reality. That, they know, makes it all the more dangerous. Such places as that lie vulnerable. They've seen it so many times themselves. If they want to hold onto those ideals, they must take means to protect them.
 
@@ -27,7 +27,7 @@ A final rule: no one may use their PC's Plays during these scenes. Those are rel
 <dd>A person in miserable straits is prone to indulge their most reprobate vices. What better way to ease your Burdens?</dd>
 <dt><a href="#/downtime/exorcism.md">Exorcism</a></dt>
 <dd>Infections of the mind require terribly invasive solutions. To subdue your Afflictions, you must hunt them down.</dd>
-<dt><a href="#/downtime/survival.md">Survival</a></dt>
+<dt><a href="#/downtime/endure.md">Endure</a></dt>
 <dd>With a little luck on your side, you only need to make it through the day.</dd>
 </dl>
 <br>

@@ -42,7 +42,7 @@
   - [Transference](/text/downtime/transference.md)
   - [Depravity](/text/downtime/depravity.md)
   - [Exorcism](/text/downtime/exorcism.md)
-  - [Survival](/text/downtime/survival.md)
+  - [Endure](/text/downtime/endure.md)
 
 - Character Creation
   - [Player characters](/text/chargen/basics.md)
