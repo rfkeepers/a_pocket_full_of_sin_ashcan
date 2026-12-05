@@ -1,6 +1,6 @@
 # Transference
 
-All the Sins your Sin Eaters consume stays trapped within them, until they excise it, dredging it from the depths of their own person. Releasing it back into the world, or burning it, or perhaps it's a matter of digestion. You can worm your way through those details at your own table. The real question is what happens as a result.
+All the Sins your Sin Eater consumes stay trapped within them until they excise it, dredging it from the depths of their own person. Releasing it back into the world, or burning it, or perhaps it's a matter of digestion. You can worm your way through those details at your own table. The real question is what happens as a result.
 
 For results, we turn to your Playbook. Every Self has a six-step story built into its definition. Should the player want to release any of the Sin they've consumed within the psychic pocket, they may transfer it into the world by stepping forward to the next stage of their story, answering the prompts and questions, and introducing what results in a scene. Afterwards they reap the benefits (generally, an opportunity to [Change](/text/playing/changes.md)).
 
