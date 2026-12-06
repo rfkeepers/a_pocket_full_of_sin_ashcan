@@ -1,6 +1,6 @@
 # A Pocket Full of Sin
 
-A PbtA game where the players journey into other peoples' minds to eat their sins.
+A PbtA game where the players journey into the psychic landscapes of peoples' minds to eat their sins.
 
 ---
 
@@ -8,11 +8,17 @@ A PbtA game where the players journey into other peoples' minds to eat their sin
 
 ### Setting
 
-1900 America. At the crossroads of rural life and urbanization. Nearing the dawn of the automobile industry. One house has electric lights, the next has gas lanterns.  Oxen pull ploughs on one farm, and a mechanical thresher tears across the next. An opera is playing, the traveling circus is in town, and someone just opened a kinetoscope parlor. Con artists get invited into houses to seance with the dead, the church of Christian Science proffers a mind-cure, and in hospitals we lobotomize unruly patients.
+America, 1900. The crossroads of rural life and urbanization. The dawn of the automobile industry. The adolescent explorations of psycheal sciences. Where one house glows by electric filaments while its neighbor smolders on gas lanterns. Oxen tug ploughs across rocky soil but a mechanical thresher tears into the wheat. An opera plays nightly in the concert hall, the railway whistles the arrival of the three ring circus, a kinetoscope parlor has opened along the boardwalk. Grieving families invite con artists in to seance with their dead relatives. The church of Christian Science proffers mind-cures to quell the ills of the body. In hospitals we lobotomize unruly patients.
 
-The players are **Sin Eaters**, living off meager pay from visiting ailing and dying persons to relieve them of their sins, guilts, fears, and other memories, permanently taking those traumas into their own bodies instead. 
+**Sin Eaters**, the players, visit ailing and dying persons to relieve them of their sin, to take that wickedness into your own bodies on their behalf. But why only the sin? Couldn't you- your patrons will ask- also take some guilt, a pain, perhaps even memories, too? We only want our loved ones to feel happy. Can you not help them? Or has all that sin stolen away your heart?
 
-Note: see the "Aside" section below about the differences between the historical practice of sin eating, and its representation in this game.
+From within their pocket of psychic reality- that locus of thought, emotion, and neurosis turned place and person and thing- you can help them. You, visitor to unvisited places, delver of mind-spaces, sin eater.
+
+But you are neither a savior nor a fixer, and you'd never give them such guarantees. After all, you've gone into pockets before and you know what waits within: temptation, trauma, solace, undiluted ecstasy. Whelmed by trials such as those, swept along believing in the unbelievable, wherein accident and desire conspire to lift the veil and reveal a person entire... it gets difficult to trust even yourself.
+
+No, you'll only make the most simple promise: that your time here will leave them changed.
+
+This is a game about changes. Not winning nor losing. Not solutions nor contests. But change: yours, theirs, the people around you, and the places to which you'll go. What becomes of the people who encounter you? And what becomes of you?
 
 ### Touchstones
 
@@ -27,24 +33,24 @@ Note: see the "Aside" section below about the differences between the historical
 
 ### Tone
 
-Psychological thriller, mind bending spaces and non-euclidean exploration, the capacity for- but not requirement to create- horror. At your table's discretion, and with all appropriate [safety](/text/playing/safety.md), sessions may include sensitive content such as physical or mental trauma, physical abuse, substance abuse, death, bodily and existential horror, and more. You are permitted and encouraged to unearth all the secrets that a person can bury within themselves.
+Psychological thriller, mind bending spaces and non-euclidean exploration, the capacity- but not requirement- for horror. At your table's discretion, and with all appropriate [safety](/text/playing/safety.md), sessions may include sensitive content such as physical or mental abuse or trauma, substance abuse, death, bodily and existential horror, and more.
 
-Sessions should also include fancy, delight, delirium, joy, beauty, stillness, insight, and reprieve. This game is your opportunity to revel in _all_ the wonders that a psyche could offer. We are creatures much greater and more interesting than our plights, and you are encouraged to wrap yourself in those comforts and elations, too.
+It should also include fancy, delight, delirium, joy, beauty, stillness, insight, and reprieve. This game is your opportunity to revel in _all_ the wonders that a psyche could offer. We are creatures much greater and more interesting than our plights. You are encouraged to unearth all the secrets that a person can bury within themselves, but you should wrap yourself in their comforts and elations, too.
 
 ### Players Should Expect
 
-Play focuses on unraveling the memories and emotions of an npc.  The general focus of play is on interpersonal narratives more so than extraordinary action, abilities, or magic. This is not power fantasy, it's about being a human that stumbles into mind-bending alternate reality.
+**People, not obstacles**: you're going to explore the materialization of a person's thoughts and emotions. This neither power fantasy nor powerless horror. It's about being a human who stumbles into mind-bending alternate reality, and what it means to connect with the innermost parts of someone.
 
-In the background, PCs are pariahs and at odds with the world. The job of sin eating may fill a social need, but this comes at the cost of alienation. This undercurrent informs us of who the players are, and what might compel a person to take on this work.
+**Cooperation, not unity**: Sin Eaters are tradespeople. No common philosophy is required for the job. Those who do the work are not often friends, but even more rarely antagonists. They become bound together by their effort, not by unifying principles or goals.
 
-No common philosophy is required for the job, therefore Sin Eaters are rarely friends or close comrades. They are bound together by their work, not by unifying principles or goals.  Likewise, they are rarely antagonists: life is hard enough already without them getting in each-others' way.
+**You are the focus, too**: Downtime play is about the players' characters. About the lives they lead beyond this job, the ties that bind them down, and the problems which nip at their heels. The players set the scenes, state the goals, and cast each other into the supporting roles.
 
 ---
 
 ## An Aside - About Sin Eating
 
-[Sin Eating](https://en.wikipedia.org/wiki/Sin-eater) is (or, at least, was) an actual religious practice that-- according to the western European version-- had the "Sin Eater" consume a ritual meal (often a simple loaf of bread and some drink) over the corpse of the recently deceased.  Through this consumption the sins of the deceased were transferred to the eater, unfettering the soul of the departed from their worldly troubles and preventing their spirit from remaining on the earth.
-
+[Sin Eating](https://en.wikipedia.org/wiki/Sin-eater) is (or, at least, was) a religious practice that-- according to the western European version-- had the "Sin Eater" consume a ritual meal (often a simple loaf of bread and some drink) over the corpse of the recently deceased.  Through this consumption the sins of the deceased were transferred to the eater, unfettering the soul of the departed from their worldly troubles and preventing their spirit from remaining on the earth.
+w
 This transfer of sin was reportedly a literal process. The eater, for their trouble, then carried that sin for the remainder of their life.  So it would go, time and again, ingesting more and more sin into their being, ever more becoming a vessel for human evils.  The writing describing the social status of those people is, well, grim.
 
 Why make this game about Sin Eaters? Two reasons.  First because there's a rich, metaphorical duplicity to the story of a person who's willing to save other people from their past failings, only to reduce their own existence to something of a reviled creature. Second because the idea that this all could play out in some mental otherworld-- an actual encounter with the lifetime of sin, not just a performative ritual of one-- is too good a combination to pass up.
@@ -67,7 +73,7 @@ A complete rotation of play occurs over three distinct phases:
 
 The [seven course meal](/text/seven_course_meal/about.md) is the ritual that kicks off each new arc of the game. In a brief set of scenes the MC introduces players to their employers, the job, and the person they're here to save. The players chase clues, sniff out secrets, challenge their employers, and prepare for the journey into the psychic pocket.
 
-Play in this phase is structured, not free-form, a series of questions which tease information through scattered granules. The first plates offers another chance to untangle to knots and peep through the keyholes. The next chase down the leads and throw accusations back at the employers. We're not solving a mystery here, we're building one.
+Play in this phase is structured, not free-form, a series of questions which tease information through scattered granules. The first plates offers another chance to untangle to knots and peep through the keyholes. The next chase down the leads and throw accusations back at the employers. Each phase grows the space. You're not solving a mystery, you're building a pocket.
 
 ### Psychic Pockets
 
@@ -84,10 +90,16 @@ In play, psychic pockets are the primary space for free-form gameplay. Play stay
 A round of opportunities for all players to recover, recuperate, and to pursue scenes that are of particular importance to their character. This is a structured phase of play; a collection of player-led scenes aimed at small, specific goals. Played troupe style, the other players and MC step in as the NPCs in the scene.
 
 Each scene has a specific purpose and boundary:
-- (If they want to release _Sin_) How has the/their world changed in consequence?
-- (If they want to recover their _Burdens_) How do they start trouble, dive into their vices, or otherwise blow off steam?
-- (If they want to face their Afflictions) The player guides all the other players through their character's own pocket space.
-- (If they want to progress a personal story) The player sets up a scene between themselves and other PCs and NPCs.
+- (If they want to use _Sin_) Each character has a unique story to unfold; what is the next chapter?
+- (If they want to recover their _Burdens_) How does the character start trouble, dive into their vices, or otherwise blow off steam?
+- (If they want to relieve their Afflictions) The player steps into the position of MC, guiding the other players through their character's own pocket space.
+- (Otherwise) The player may set up any scene they want. This is their time to explore.
+
+---
+
+<img src="/web/images/no_ai_vector_red.svg" alt="human made, no ai" width="200"/>
+
+This project has been, and will always be, 100% made by humans.
 
 ---
 

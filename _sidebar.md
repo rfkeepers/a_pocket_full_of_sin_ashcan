@@ -49,3 +49,6 @@
   <!-- - [Creating a Character](/text/playbooks/creating-a-character.md) -->
   - [Selves](/text/chargen/selves/self_sheet.md)
   - [Egos](/text/chargen/egos/ego_sheet.md)
+
+- Meta
+  - [Credits](/text/meta/credits.md)
