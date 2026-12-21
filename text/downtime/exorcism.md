@@ -6,7 +6,11 @@ The body will not fight this off. The mind will not persevere. But this parasite
 
 Exorcism downtimes provide a truly special kind of scene to play through. Unlike the other downtimes, the conductor doesn't play their character. Instead, they momentarily step into the position of MC. An exorcism scene, you see, is a little incursion into a pocket. The Conductor's character's pocket reality, to be precise.
 
-All the other players at the table, including the MC, take the role of sin eaters: their own character, or some new one (according to the direction of the conductor). They'll work the exorcism itself. Like the other downtimes, even though the scene takes place in a psychic pocket, the PCs' plays are not to be used. Our focus still rests on the Conductor. They get the final say.
+## Guide
+
+All the other players at the table, including the MC, take the role of sin eaters (their own character, or some new one, according to the direction of the conductor) another visitor, or the affliction itself. These players perform the exorcism.
+
+Like the other downtimes, even though the scene takes place in a psychic pocket, the PCs' plays are not to be used. Our focus still rests on the Conductor. They get the final say.
 
 To begin, the Conductor leads the visitors into their Character's mind. First, where in their pocket are they? What memory, belief, or perception is unveiled through this space? Next, how does the affliction manifest itself here? What is the effect of looking at it, or hearing it, or smelling it? How does its presence here change the mode of that location? How does it react to the visitors?
 

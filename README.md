@@ -31,19 +31,19 @@ This is a game about changes. Not winning nor losing. Not solutions nor contests
 - [What Dreams May Come](https://www.imdb.com/title/tt0120889)
 
 
-### Tone
+### Content and Tone
 
-Psychological thriller, mind bending spaces and non-euclidean exploration, the capacity- but not requirement- for horror. At your table's discretion, and with all appropriate [safety](/text/playing/safety.md), sessions may include sensitive content such as physical or mental abuse or trauma, substance abuse, death, bodily and existential horror, and more.
+Cast yourselves into the feelings people lock away within themselves. Psychological thrills, mind bending spaces and non-euclidean exploration, the terror of a memory given enough form to crawl piteously out of the depths and into your consciousness. At your table's discretion, and with all appropriate [safety](/text/playing/safety.md), Pockets present an opportunity to navigate sensitive content such as physical or mental abuse or trauma, substance abuse, death, bodily and existential horror, and more.
 
-It should also include fancy, delight, delirium, joy, beauty, stillness, insight, and reprieve. This game is your opportunity to revel in _all_ the wonders that a psyche could offer. We are creatures much greater and more interesting than our plights. You are encouraged to unearth all the secrets that a person can bury within themselves, but you should wrap yourself in their comforts and elations, too.
+No human is only ever their worst self, and the same goes for their Pockets: all the fancy, delight, delirium, joy, beauty, stillness, insight, and reprieve forms within there as well. Take your opportunity to revel in _all_ the wonders that a psyche could offer. We are creatures much greater and more interesting than our plights. Unearth all the secrets that a person can bury within themselves, yes, but wrap yourself in their comforts and elations, too.
 
 ### Players Should Expect
 
-**People, not obstacles**: you're going to explore the materialization of a person's thoughts and emotions. This neither power fantasy nor powerless horror. It's about being a human who stumbles into mind-bending alternate reality, and what it means to connect with the innermost parts of someone.
+**People, not obstacles**: you're going to explore the materialization of a person's thoughts and emotions. This is neither power fantasy nor powerless horror. It's about being a human who stumbles into mind-bending alternate reality to connect with the innermost parts of someone. It's not about what problems you can solve, it's about how the distilled framing of life in the Pocket reflects back at your own.
 
-**Cooperation, not unity**: Sin Eaters are tradespeople. No common philosophy is required for the job. Those who do the work are not often friends, but even more rarely antagonists. They become bound together by their effort, not by unifying principles or goals.
+**Collaboration required, cooperation optional**: Sin Eaters are tradespeople. Bound together by common effort. The job doesn't require common philosophy or unifying goals. You don't even choose who you work with, and you don't have to like the choices, either. Friendship isn't an expectation. Then again, outright antagonism is more rare still. Life can be hard enough without that trouble.
 
-**You are the focus, too**: Downtime play is about the players' characters. About the lives they lead beyond this job, the ties that bind them down, and the problems which nip at their heels. The players set the scenes, state the goals, and cast each other into the supporting roles.
+**You are the story arc**: Downtime play is about the players' characters. About the lives they lead beyond this job, the ties that bind them down, and the problems which nip at their heels. The players set the scenes, state the goals, and cast each other into the supporting roles. These are the lives the characters carry into the pocket with them.
 
 ---
 
@@ -94,6 +94,26 @@ Each scene has a specific purpose and boundary:
 - (If they want to recover their _Burdens_) How does the character start trouble, dive into their vices, or otherwise blow off steam?
 - (If they want to relieve their Afflictions) The player steps into the position of MC, guiding the other players through their character's own pocket space.
 - (Otherwise) The player may set up any scene they want. This is their time to explore.
+
+---
+
+## Development Status
+
+Overall: nearing playability, but not there yet.
+
+### Core Systems Required for Playtesting
+
+1. Selves (playbooks)
+2. Egos (playbooks)
+
+### What I Worry About At Night
+
+1. The questions in the Seven Course Meal pulling their weight.
+2. Interplay between Hesitance and Anchors hitting the correct stride.
+3. Bindings and Promises appearing in play without adding burden.
+4. Putting off Sensitivity Reading until after all the mechanics are drafted.
+5. Selves balancing appropriately between specificity and ambiguity.
+6. Whether downtime scenes are going to hit the right stride.
 
 ---
 

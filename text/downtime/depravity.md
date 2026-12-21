@@ -4,6 +4,8 @@ No one holds out against their burdens forever. It's the wanting what starts the
 
 Then you crawl out from some abrasive container of a failing mind and it becomes a matter of necessity. Of carnal hunger and psychic fires. It's not tomorrow. It's today. It's today and you are going to get yours. Even if you have to break rules and violate decorum to get there.
 
+## Guide
+
 Picking Depravity requires the player to show how their character succumbs to vice or frustration to act in self indulgence, self destruction, or self harm.
 
 These are all tricky topics to work through. Always mind your table's [safety](/text/playing/safety.md), and always clearly explain what content you expect to talk about in your scene before beginning it.

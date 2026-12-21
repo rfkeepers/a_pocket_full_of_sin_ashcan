@@ -74,7 +74,7 @@
 
   ###### Growth
 
-  Hold a `Change of Nerves` and a `Change of Mind`.
+  Hold a `Change of Beliefs` and a `Change of Mind`.
   </div>
   </div>
   <br>
@@ -100,7 +100,7 @@
 
   ###### Fulfillment
 
-  Hold a `Change of Nerves` and a `Change of Mind`.
+  Hold a `Change of Beliefs` and a `Change of Mind`.
   </div>
   </div>
   <br>
