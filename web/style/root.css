@@ -202,3 +202,25 @@ dl {
 code {
   white-space: break-spaces !important;
 }
+
+details {
+  margin-top: 4px;
+  cursor: pointer;
+}
+
+details summary::marker {
+    display: none;
+    content: "";
+}
+
+details summary:before {
+  content: "";
+  padding-right: 4px;
+  color: var(--text-dim-color);
+}
+
+details[open] summary:before {
+  content: "";
+  padding-right: 4px;
+  color: var(--text-dim-color);
+}

@@ -5,4 +5,4 @@ class egoAnchors extends HTMLElement {
   }
 }
 
-customElements.define("ego-nchors", egoAnchors);
+customElements.define("ego-anchors", egoAnchors);

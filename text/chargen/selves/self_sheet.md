@@ -1,25 +1,36 @@
-<h1>Your Self</h1>
+# I am Myself
+
 <div class="fullwidth">
   <div class="fillable"><b>Player Name</b>:</div>
   <div class="fillable"><b>Player Pronouns</b>:</div>
 </div>
 <br>
-<h2>Appearance</h2>
-<br>
+
+## Appearance
+
 <dl>
   <dt>Presentation</dt>
   <dd>manly, feminine, a bit of both, not much of either, as I see fit, elsewise</dd>
   <dt>Cut of your jib</dt>
-  <dd>pampered-plump, work-ravaged, silk-smooth, weather-stained, cadaver-walking, untamed</dd>
+  <dd>pampered-plump, work-ravaged, silk-smooth, weather-stained, cadaver-walking, citizen-untamed</dd>
   <dt>Mien</dt>
   <dd>wild rose, rattlesnake, raven, honeypot, ogre, apple, hound, cherub, fox, peacock, rat, songbird, steam engine</dd>
   <dt>Never once accused of</dt>
   <dd>generosity, abundant intellect, pacifism, honesty, moderation, over-exertion, fidelity, murder</dd>
-  <dt>My sin feels like</dt>
-  <dd>tbd for each self</dd>
+  <details>
+  <summary>
+  <dt style="display: inline;">My sin feels like</dt>
+  <p class="subtext">(optional. content warning: visceral descriptions, body horror)</p>
+  </summary>
+  <dd>
+  tbd for each self
+  </dd>
+  </details>
 </dl>
+<br>
 
-<h2>Anchors</h2>
+## Anchors
+
 <ul class="anchor-list">
   <li class="anchor-li">Anchor 1</li>
   <li class="anchor-li">Anchor 2</li>
@@ -27,8 +38,9 @@
   <li class="anchor-li">Anchor 4</li>
   <li class="anchor-li">Anchor 5</li>
 </ul>
-<h2>Plays</h2>
-<p class="subtext">Pick 1 to start.</p>
+<br>
+
+## Plays
 
 ####  Compose a template
 
@@ -38,12 +50,11 @@
 
 **When you conjure up a playbook,** roll.  On 2, you come up with something that both matches the theme and has interesting mechanics. On 1, it either matches the theme or has interesting mechanics, pick one.  On a miss, it's not working out. Scrap it and start over again.
 
-<br>
-<h2>Story</h2>
-<br>
+## Your Story
 
-##### Ⓞ The Introduction
+Start play at Ⓞ. If you have Sin, use [Transference](/text/downtime/transference.md) during Downtime to take the next step forward.
 
+<header-divider>Ⓞ</header-divider>
 Ask or tell a player which one fits their character. Now bind yourself to them. The first of these bindings begins Locked. The second remains Unlocked. Don't forget to write your feeling towards them, as part of the binding.
 
 Select no more than two of the three choices.
@@ -59,62 +70,42 @@ Select no more than two of the three choices.
 </dl>
 </div>
 
----
-
-</div>
-
-##### ⓵ The Beginning
-
+<header-divider>⓵</header-divider>
 Establish what is at stake in your character's life.
 
 <div class="reward">
   Hold a <code>Change of Mind</code>.
 </div>
 
----
-
-##### ⓶ The Problem
-
+<header-divider>⓶</header-divider>
 Your situation gets complicated. Who or what in your life is affected?  
 
 <div class="reward">
 Hold a <code>Change of Beliefs</code> and a <code>Change of Mind</code>.
 </div>
 
----
-
-##### ⓷ The Danger
-
+<header-divider>⓷</header-divider>
 The problem begins to affect your life in real ways. It follows you into the pocket, where you thought you were safe.
 
 <div class="reward">
 Hold a <code>Change of Heart</code> and a <code>Change of Mind</code>.
 </div>
 
----
-
-##### ⓸ The Faint Hope
-
+<header-divider>⓸</header-divider>
 A momentary reprieve. The problem abates or fades into the background for some time. What burden or danger are you free of?
 
 <div class="reward">
 Hold a <code>Change of Beliefs</code> and a <code>Change of Mind</code>.
 </div>
 
----
-
-##### ⓹ The Tragedy
-
+<header-divider>⓹</header-divider>
 What power is offered to a little mote of dust like yourself? None. Truly. You are the miserable focus of the universe.
 
 <div class="reward">
 Hold a <code>Change of Heart</code> and a <code>Change of Mind</code>.
 </div>
 
----
-
-##### ⓺ The Resolution
-
+<header-divider>⓺</header-divider>
 It's over. How has your life changed?  What have you become?
 
 <div class="reward">
