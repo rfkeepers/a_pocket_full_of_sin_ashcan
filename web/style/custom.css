@@ -46,7 +46,7 @@
   background: var(--bg-blurb-color);
   border-radius: 12px;
   border-left: 1px solid var(--sub-header-color);
-  padding: 1px 2% 1px 2.5%;
+  padding: 8px 2% 1px 2.5%;
 }
 
 .example::before {
@@ -64,6 +64,30 @@
 }
 
 .example p:first-of-type {
+  margin-top: 4px;
+}
+
+/* =============================================================== */
+/* explainer */
+/* =============================================================== */
+
+.explainer {
+  background: var(--bg-blurb-color);
+  border-radius: 12px;
+  border-top: 1px solid var(--sub-header-color);
+  border-bottom: 1px solid var(--sub-header-color);
+  padding: 8px 2% 1px 2.5%;
+}
+
+.explainer p {
+  padding-left: 1em;
+}
+
+.explainer li {
+  margin-left: 0.5em;
+}
+
+.explainer p:first-of-type {
   margin-top: 4px;
 }
 
@@ -244,23 +268,13 @@ dl.selectable dd strong {
   background: var(--bg-blurb-color);
   border-radius: 12px;
   border-left: 1px solid var(--sub-header-color);
-  padding: 4px 2% 8px 2.5%;
+  padding: 12px 2% 16px 2.5%;
 }
 
 .reward p {
   padding-left: 1em;
-  margin-bottom: 4px;
 }
 
-.reward li::marker {
-  content: "✧ ";
-}
-
-.reward li {
-  margin-left: 2rem;
-}
-
-.reward li p {
-  margin: 0;
-  padding: 0;
+.reward ul {
+  margin-bottom: 0;
 }

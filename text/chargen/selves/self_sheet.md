@@ -15,7 +15,7 @@
   <dd>wild rose, rattlesnake, raven, honeypot, ogre, apple, hound, cherub, fox, peacock, rat, songbird, steam engine</dd>
   <dt>Never once accused of</dt>
   <dd>generosity, abundant intellect, pacifism, honesty, moderation, over-exertion, fidelity, murder</dd>
-  <dt>Hiding a sin like</dt>
+  <dt>My sin feels like</dt>
   <dd>tbd for each self</dd>
 </dl>
 
@@ -32,107 +32,118 @@
 
 ####  Compose a template
 
-**When you create a character sheet template,** roll.  On 2, the sheet is complete and ready for you to start working on individual playbooks. On 1, you could play ahead, but you'll spend a lot of time fixing up all the little things when you inevitably change your mind.  On a miss, there's still so much to be done.
+**When you create a character sheet template,** roll.  On 2, the sheet is complete and ready for you to start working on individual playbooks. On 1, you could go ahead and call it done, but you'll spend a lot of time fixing up all the little things when you inevitably change your mind.  On a miss, there's still so much to do.
 
 ####  Think up a playbook
 
-**When you conjure up a playbook,** roll.  On 2, you come up with something that both matches the theme and has interesting mechanics. On 1, it either matches the theme or has interesting mechanics, pick one.  On a miss, it's not working out.  Scrap it and start over again.
+**When you conjure up a playbook,** roll.  On 2, you come up with something that both matches the theme and has interesting mechanics. On 1, it either matches the theme or has interesting mechanics, pick one.  On a miss, it's not working out. Scrap it and start over again.
 
 <br>
-<h2>Sin</h2>
-<p class="subtext">Begin at Ⓞ . Play to the next stage each time you feast on your sin.</p>
-<div class="list-stages">
-  <div class="stage-li">
+<h2>Story</h2>
+<br>
 
-  ##### Ⓞ The Introduction
+##### Ⓞ The Introduction
 
-  Answer the following questions with the other characters.
-  - Who am I?
-  - Who are you?
-  - I know that I am I, but are you, you?
+Ask or tell a player which one fits their character. Now bind yourself to them. The first of these bindings begins Locked. The second remains Unlocked. Don't forget to write your feeling towards them, as part of the binding.
 
-  </div>
-  <div class="reward">
-  <div class="stage-li">
+Select no more than two of the three choices.
 
-  ##### ⓵ The Beginning
+<div class="reward">
+<dl>
+  <dt>󰄱 Who am I?</dt>
+  <dd>Binding:<strong>You...</strong></dd>
+  <dt>󰄱 Who are you?</dt>
+  <dd>Binding:<strong>You...</strong></dd>
+  <dt>󰄱 I know that I am I, but are you, you?</dt>
+  <dd>Binding:<strong>You...</strong></dd>
+</dl>
+</div>
 
-  Establish what is at stake in life for your character.
+---
 
-  ###### Selfhood
+</div>
 
-  Hold a `Change of Mind`.
-  </div>
-  </div>
-  <br>
-  <div class="reward">
-  <div class="stage-li">
+##### ⓵ The Beginning
 
-  ##### ⓶ The Problem
+Establish what is at stake in your character's life.
 
-  Your situation gets complicated. Who or what in your life is affected?
+<div class="reward">
+  Hold a <code>Change of Mind</code>.
+</div>
 
-  ###### Growth
+---
 
-  Hold a `Change of Beliefs` and a `Change of Mind`.
-  </div>
-  </div>
-  <br>
-  <div class="reward">
-  <div class="stage-li">
+##### ⓶ The Problem
 
-  ##### ⓷ The Danger
+Your situation gets complicated. Who or what in your life is affected?  
 
-  The problem begins to affect your life in real ways. It follows you into the pocket, where you thought you were safe.
+<div class="reward">
+Hold a <code>Change of Beliefs</code> and a <code>Change of Mind</code>.
+</div>
 
-  ###### Realization
+---
 
-  Hold a `Change of Heart` and a `Change of Mind`.
-  </div>
-  </div>
-  <br>
-  <div class="reward">
-  <div class="stage-li">
+##### ⓷ The Danger
 
-  ##### ⓸ The Faint Hope
+The problem begins to affect your life in real ways. It follows you into the pocket, where you thought you were safe.
 
-  A momentary reprieve. The problem abates or fades into the background for some time. What burden or danger are you free of?
+<div class="reward">
+Hold a <code>Change of Heart</code> and a <code>Change of Mind</code>.
+</div>
 
-  ###### Fulfillment
+---
 
-  Hold a `Change of Beliefs` and a `Change of Mind`.
-  </div>
-  </div>
-  <br>
-  <div class="reward">
-  <div class="stage-li">
+##### ⓸ The Faint Hope
 
-  ##### ⓹ The Tragedy
+A momentary reprieve. The problem abates or fades into the background for some time. What burden or danger are you free of?
 
-  What power is offered to a little mote of dust like yourself? None. Truly. You are the miserable focus of the universe.
+<div class="reward">
+Hold a <code>Change of Beliefs</code> and a <code>Change of Mind</code>.
+</div>
 
-  ###### Strength
+---
 
-  Hold a `Change of Heart` and a `Change of Mind`.
-  </div>
-  </div>
-  <br>
-  <div class="reward">
-  <div class="stage-li">
+##### ⓹ The Tragedy
 
-  ##### ⓺ The Resolution
+What power is offered to a little mote of dust like yourself? None. Truly. You are the miserable focus of the universe.
 
-  It's over.
+<div class="reward">
+Hold a <code>Change of Heart</code> and a <code>Change of Mind</code>.
+</div>
 
-  ###### Resignation
+---
 
-  Pick one:
-  - Persist. Continue playing this character, just as they are.
-  - Change. Select a new Self and start over with that Sin track.
-  - Retire. Hand your sheet to the MC and pick up another one.
+##### ⓺ The Resolution
 
-  </div>
-  </div>
+It's over. How has your life changed?  What have you become?
+
+<div class="reward">
+Pick one:
+<ul>
+<li><strong>Persist</strong>. Continue playing this character, just as they are.</li>
+<li><strong>Retire</strong>. Hand your sheet to the MC and pick up another one.</li>
+<li><strong>Change</strong>. Select a new Self and start over with that Sin track.</li>
+</ul>
+</div>
+<br>
+
+---
+
+<div class="explainer">
+
+### Playing the Self
+
+Here's the general idea.
+
+#### Special attention
+
+Maybe I don't even need this.
+
+#### Character Ideas
+
+- Bob the Smarfer.
+- Judy the Vrimbler.
+
 </div>
 
 ---

@@ -22,13 +22,15 @@ Setting a binding to a play gives it an intentionally tight focal point. If you'
 
 > Gaby is curious about Jack. She cannot **Barge in** on him, or _try to prove him wrong_.
 
-This version extends the example with the anchor _Try to prove someone wrong_. With anchors, unlike plays, the players are expected to enforce the constraint anytime it comes up in the conversation, regardless of the context in which it appears.
+This version extends the example with the anchor _Try to prove someone wrong_. With Anchors, unlike Plays, the players are expected to enforce the constraint anytime it comes up in the conversation, regardless of the context in which it appears.
 
-Anchor bindings don't interact with the other rules about anchors. For example, when it comes to character sheets, anchors are normally tracked as being active or inactive. That status doesn't matter for a binding. The binding is what it is, and the state of that anchor is a separate matter entirely.
+Anchor bindings don't interact with the other rules about Anchors. For example, when it comes to character sheets, Anchors are normally tracked as being active or inactive. That status doesn't matter for a binding. The binding is what it is, and the state of that anchor is a separate matter entirely.
 
 ## Bindings and promises
 
-On top of the other effects, all bindings impose one additional constraint regardless of how the binding is written. Anytime whomever holds the binding asks for a promise from the bound character, their request cannot be denied, unless the bound character takes a step toward `Adrift` to distance themselves from their feelings.
+On top of the other effects, all bindings impose one additional constraint regardless of how the binding is written. Anytime whomever holds the binding asks for a promise from the bound character, their request cannot be denied, unless the Bound character accepts the **Disharmony** required.
+
+<!-- unless the bound character takes a step toward `Adrift` to distance themselves from their feelings. -->
 
 ## Recording your bindings
 
@@ -48,12 +50,16 @@ Some rules may tell you to either _lock_ or _break_ your bindings. When locking,
 
 ## Advanced Bindings
 
-You already know that bindings use plays and anchors for their constraints. In truth there's no actual rule about what you are and are not allowed to write for a constraint. We kept it to plays and anchors earlier only to simplify the world a little more. If you're just starting to play the game, it's still suggested that you stick with those rule alone. But if you're familiar with that already and looking for other ways to qualify your character's relationships, here's some ideas to chase.
+You already know that bindings use Plays and Anchors for their constraints. In truth there's no actual rule about what you are and are not allowed to write for a constraint. We kept it to Plays and Anchors earlier only to simplify the world a little more. If you're just starting to play the game, it's still suggested that you stick with those rule alone. But if you're already familiar and looking for more ways to guide your relationships, you're welcome to write anything.
 
-Making up constraints on the fly ("she can never tell him a lie") is an obvious starting point. It's also an easy way to write a poor or ineffective binding. What you should try instead is to flip the requirements of the constraint, to make it a statement about what the bound character _must_ do, instead of what isn't allowed.
+The main tip: make the binding demand taking a certain action, not on preventing it. Sure, above we said constraints are restrictive by nature, and disallow the character from taking an action. That works well with Plays and Anchors because it forces players to change the set of tools they could use to interact with another character. As a result, they behave differently.
+
+When you drop the mechanical underpinning to constraint general behavior (for example: `she can never tell him a lie`) it's easy to write a binding that doesn't surface in conversation. If you want more restriction, focus on something the character is actively trying to accomplish. Make them pursue their wants from a different angle. Otherwise, pick something you want to make that character do, and require them to play along.
 
 > Jack obeys Gaby. He must always follow her when she says "come along".
+
 > Gaby desires Jack. She must **Catch his eye** at least once every session.
+
 > Jack cherishes Gaby. Whenever he sees her **Revel**, he must **Draw her out** to learn more about her past.
 
 ---

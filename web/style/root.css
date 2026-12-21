@@ -198,3 +198,7 @@ dd:last-child {
 dl {
   margin: 0;
 }
+
+code {
+  white-space: break-spaces !important;
+}
