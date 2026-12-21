@@ -1,5 +1,23 @@
 # A Pocket Full of Sin
 
+<!--toc:start-->
+- [A Pocket Full of Sin](#a-pocket-full-of-sin)
+  - [Overview](#overview)
+    - [Setting](#setting)
+    - [Touchstones](#touchstones)
+    - [Content and Tone](#content-and-tone)
+    - [Players Should Expect](#players-should-expect)
+  - [An Aside - About Sin Eating](#an-aside-about-sin-eating)
+  - [Gameplay Loop](#gameplay-loop)
+    - [The Seven Course Meal](#the-seven-course-meal)
+    - [Psychic Pockets](#psychic-pockets)
+    - [Downtime](#downtime)
+  - [Development Status](#development-status)
+    - [Core Systems Required for Playtesting](#core-systems-required-for-playtesting)
+    - [Secondary Content to Write](#secondary-content-to-write)
+    - [What I Worry About At Night](#what-i-worry-about-at-night)
+<!--toc:end-->
+
 A PbtA game where the players journey into the psychic landscapes of peoples' minds to eat their sins.
 
 ---
@@ -105,6 +123,17 @@ Overall: nearing playability, but not there yet.
 
 1. Selves (playbooks)
 2. Egos (playbooks)
+
+### Secondary Content to Write
+
+1. Affliction concepts.
+2. Character creation guide.
+3. Pocket space setting page.
+4. MC guide.
+5. First-session and one-shot play guides.
+6. NPC creation.
+7. Location creation.
+8. A couple prewritten play modules.
 
 ### What I Worry About At Night
 
