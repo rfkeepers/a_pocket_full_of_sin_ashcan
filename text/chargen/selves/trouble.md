@@ -116,7 +116,7 @@ Hold a <code>Change of Heart</code> and a <code>Change of Mind</code>.
 
 <header-divider>⓺</header-divider>
 Stop running. Pick one: 
-- Free yourself. End your hunter. By any means necessary. Kill them if necessary.
+- Free yourself. End your hunter. By any means necessary. Kill them if you have to.
 - Give up. Show us how you say your goodbyes to your attachments. You don't have to disappear immediately, but your mind is made up and we all know where you're headed. What your hunter does with you then is their business.
 
 <div class="reward">
@@ -142,6 +142,10 @@ Playing as Trouble doesn't mean you're expected to stir the pot and start fights
 If you'd prefer to lean away from any nasty business, consider any persona who could be on the run, trying to lay low. Debtors, thieves after a special heist, someone evading a lover or spouse, political dissidents, stalkers. If you can imagine a reason to get pursued, you can fit it in.
 
 Don't be afraid to go for the supernatural. Do you owe payment on a deal made with a devil at midnight? Is your bloodline cursed? Did you summon up a malevolence that you couldn't put down again? Are you haunted? Perhaps by an old and powerful entity that turned its attentions to your body. 
+
+#### Safety
+
+When choosing to play as Trouble, check in with your table before committing to your story. Pursuit can be a traumatic experience, and the story will require your fellow players to step into the role of the pursued, pursuer, or those who get hurt in the chase. If anyone isn't comfortable helping those scenes play out you may have a difficult time putting your story into the spotlight.
 
 </div>
 
