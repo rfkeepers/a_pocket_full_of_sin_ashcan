@@ -1,5 +1,7 @@
 # I am Trouble
 
+> Content warning: this playbook contains depictions of stalking and pursuers.
+
 <div class="fullwidth">
   <div class="fillable"><b>Player Name</b>:</div>
   <div class="fillable"><b>Player Pronouns</b>:</div>
@@ -19,7 +21,7 @@
   <dd>chivalry, pacifism, honesty, moderation, selflessness, fidelity, murder</dd>
   <details>
   <summary>
-  <dt style="display: inline;">My sin feels like</dt>
+  <dt style="display: inline;">Your sin feels like</dt>
   <p class="subtext">(optional. content warning: visceral descriptions, body horror)</p>
   </summary>
   <dd>
@@ -32,11 +34,11 @@
 ## Anchors
 
 <ul class="anchor-list">
-  <li class="anchor-li">Anchor 1</li>
-  <li class="anchor-li">Anchor 2</li>
-  <li class="anchor-li">Anchor 3</li>
-  <li class="anchor-li">Anchor 4</li>
-  <li class="anchor-li">Anchor 5</li>
+  <li class="anchor-li">Toss a problem into someone else's lap</li>
+  <li class="anchor-li">Reward someone for helping you out</li>
+  <li class="anchor-li">Hamstring a nuisance</li>
+  <li class="anchor-li">Suffer no one to spill info that exposes you</li>
+  <li class="anchor-li">Fight your way out of discomfort or fear</li>
 </ul>
 <br>
 
@@ -61,59 +63,68 @@ Select no more than two of the three choices.
 
 <div class="reward">
 <dl>
-  <dt>󰄱 Who am I?</dt>
-  <dd>Binding:<strong>You...</strong></dd>
-  <dt>󰄱 Who are you?</dt>
-  <dd>Binding:<strong>You...</strong></dd>
-  <dt>󰄱 I know that I am I, but are you, you?</dt>
-  <dd>Binding:<strong>You...</strong></dd>
+  <dt>󰄱 <span class="blank"></span> has pulled you out of a couple scrapes or has taken a fall to protect you. Why were they willing to help you?</dt>
+  <dd>Binding: You can never <strong>toss a problem into their lap</strong>.</dd>
+  <br>
+  <dt>󰄱 <span class="blank"></span> bears marks of some troubled history all their own. Have they opened up to you about their past?</dt>
+  <dd>Binding: Whenever you <strong>Take the Temperature</strong>, you must ask them "what do you intend to do?" or "what are you keeping hidden?"</dd>
+  <br>
+  <dt>󰄱 is too clean. They should keep away from me. That would be best for both of us.<span class="blank"></span></dt>
+  <dd>Binding: You can never <strong>Catch Their Eye</strong>.</dd>
 </dl>
 </div>
 
 <header-divider>⓵</header-divider>
-Establish what is at stake in your character's life.
+Introduce your attachments:
+- <span class="blank"></span>, who is too naive to see what a bad idea it is to invite you into their life.
+- <span class="blank"></span>, who never fails you when you need someone to rely on.
+- <span class="blank"></span>, who is always hunting you down.
 
 <div class="reward">
   Hold a <code>Change of Mind</code>.
 </div>
 
 <header-divider>⓶</header-divider>
-Your situation gets complicated. Who or what in your life is affected?  
+You fall prey to a clever trap. Now your hunter has you cornered. How did they manage to catch you? How do you escape? 
 
 <div class="reward">
 Hold a <code>Change of Beliefs</code> and a <code>Change of Mind</code>.
 </div>
 
 <header-divider>⓷</header-divider>
-The problem begins to affect your life in real ways. It follows you into the pocket, where you thought you were safe.
+Your hunter goes after one of your attachments. Whom? How do you protect them?
 
 <div class="reward">
 Hold a <code>Change of Heart</code> and a <code>Change of Mind</code>.
 </div>
 
 <header-divider>⓸</header-divider>
-A momentary reprieve. The problem abates or fades into the background for some time. What burden or danger are you free of?
+Nowhere feels safe any longer. Not for you, and not for the people attached to you. You'll have to pick: drive one of them out of your life, where at least they'll be far away from the danger; or draw one of them closer in to your life, where at least you can keep an eye on them.
 
 <div class="reward">
 Hold a <code>Change of Beliefs</code> and a <code>Change of Mind</code>.
 </div>
 
 <header-divider>⓹</header-divider>
-What power is offered to a little mote of dust like yourself? None. Truly. You are the miserable focus of the universe.
+Your hunter appears everywhere you go. Around corners and in shadows. They invade your dreams. They follow you into pockets, the one place they should never appear. 
+
+Write your hunter on your sheet as an affliction. Unlike your other afflictions, you are not allowed to Exorcise them at Downtime.
 
 <div class="reward">
 Hold a <code>Change of Heart</code> and a <code>Change of Mind</code>.
 </div>
 
 <header-divider>⓺</header-divider>
-It's over. How has your life changed?  What have you become?
+Stop running. Pick one: 
+- Free yourself. End your hunter. By any means necessary. Kill them if necessary.
+- Give up. Show us how you say your goodbyes to your attachments. You don't have to disappear immediately, but your mind is made up and we all know where you're headed. What your hunter does with you then is their business.
 
 <div class="reward">
 Pick one:
 <ul>
 <li><strong>Persist</strong>. Continue playing this character, just as they are.</li>
 <li><strong>Retire</strong>. Hand your sheet to the MC and pick up another one.</li>
-<li><strong>Change</strong>. Select a new Self and start over with that Sin track.</li>
+<li><strong>Change</strong>. Select a new Self and start over with a new story.</li>
 </ul>
 </div>
 <br>
@@ -122,18 +133,15 @@ Pick one:
 
 <div class="explainer">
 
-### Playing the Self
+### Playing Trouble
 
-Here's the general idea.
+Trouble reaches out to two different archetypes: the people who stir up trouble anytime they're around, the and people whom trouble follows like a hungry storm.
 
-#### Special attention
+Playing as Trouble doesn't mean you're expected to stir the pot and start fights. You certainly can; it's a fitting persona for a lowlife or crook that hustles Sin Eating as one more side gig, or a convict escaped from custody and willing to do anything not to go back. Think of the people you've wronged in your life and why they might want retribution.
 
-Maybe I don't even need this.
+If you'd prefer to lean away from any nasty business, consider any persona who could be on the run, trying to lay low. Debtors, thieves after a special heist, someone evading a lover or spouse, political dissidents, stalkers. If you can imagine a reason to get pursued, you can fit it in.
 
-#### Character Ideas
-
-- Bob the Smarfer.
-- Judy the Vrimbler.
+Don't be afraid to go for the supernatural. Do you owe payment on a deal made with a devil at midnight? Is your bloodline cursed? Did you summon up a malevolence that you couldn't put down again? Are you haunted? Perhaps by an old and powerful entity that turned its attentions to your body. 
 
 </div>
 

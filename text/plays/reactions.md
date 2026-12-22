@@ -9,9 +9,9 @@ Reaction plays reward attention and inward consideration with value equal to act
 All reaction plays are marked with a  in the name, and all rules affecting reaction plays apply to them equally.
 
 ---
-###  Take their measure
+###  Take the temperature
 
-**When you measure someone up,** even with just a glance, even at a distance, roll. On a hit, ask their player one of the following questions and they must answer honestly. On 2, ask one more.
+When you **get a read on the people here**, even with just a glance, even at a distance, roll. On a hit, ask two questions. On 2, ask a third. For each question, name the character you're asking about. Their player will answer you.
 
 - _What do you intend to do, and how far are you prepared to go?_
 - _Where are you open to me? Where are you vulnerable, and where are you guarded?_
@@ -19,7 +19,8 @@ All reaction plays are marked with a  in the name, and all rules affecting re
 - _What do you expect to happen, and how do you feel about it?_
 - _What are you forgetting, ignoring, or keeping hidden (possibly from yourself)?_
 
-On a miss, ask them what goes wrong. They might have you choose 1 anyway, but be prepared for the worst. Perhaps you revealed your attention to them.
+On a miss, ask one question anyway, then ask them what goes wrong. Be prepared for the worst. Perhaps they noticed your scrutiny.
+
 <!---->
 <!-- <div class="burden"> -->
 <!---->

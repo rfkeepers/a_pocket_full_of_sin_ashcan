@@ -19,7 +19,7 @@
   <dd>generosity, abundant intellect, pacifism, honesty, moderation, over-exertion, fidelity, murder</dd>
   <details>
   <summary>
-  <dt style="display: inline;">My sin feels like</dt>
+  <dt style="display: inline;">Your sin feels like</dt>
   <p class="subtext">(optional. content warning: visceral descriptions, body horror)</p>
   </summary>
   <dd>
@@ -32,11 +32,11 @@
 ## Anchors
 
 <ul class="anchor-list">
-  <li class="anchor-li">Anchor 1</li>
-  <li class="anchor-li">Anchor 2</li>
-  <li class="anchor-li">Anchor 3</li>
-  <li class="anchor-li">Anchor 4</li>
-  <li class="anchor-li">Anchor 5</li>
+  <li class="anchor-li">Anchor</li>
+  <li class="anchor-li">Anchor</li>
+  <li class="anchor-li">Anchor</li>
+  <li class="anchor-li">Anchor</li>
+  <li class="anchor-li">Anchor</li>
 </ul>
 <br>
 
@@ -61,17 +61,22 @@ Select no more than two of the three choices.
 
 <div class="reward">
 <dl>
-  <dt>󰄱 Who am I?</dt>
-  <dd>Binding:<strong>You...</strong></dd>
-  <dt>󰄱 Who are you?</dt>
-  <dd>Binding:<strong>You...</strong></dd>
-  <dt>󰄱 I know that I am I, but are you, you?</dt>
-  <dd>Binding:<strong>You...</strong></dd>
+  <dt>󰄱 <span class="blank"></span></dt>
+  <dd>Binding: You...<strong></strong></dd>
+  <br>
+  <dt>󰄱 <span class="blank"></span></dt>
+  <dd>Binding: You...<strong></strong></dd>
+  <br>
+  <dt>󰄱 <span class="blank"></span></dt>
+  <dd>Binding: You...<strong></strong></dd>
 </dl>
 </div>
 
 <header-divider>⓵</header-divider>
-Establish what is at stake in your character's life.
+Introduce your attachments:
+- <span class="blank"></span>, who is...
+- <span class="blank"></span>, who is...
+- <span class="blank"></span>, who is...
 
 <div class="reward">
   Hold a <code>Change of Mind</code>.
@@ -113,7 +118,7 @@ Pick one:
 <ul>
 <li><strong>Persist</strong>. Continue playing this character, just as they are.</li>
 <li><strong>Retire</strong>. Hand your sheet to the MC and pick up another one.</li>
-<li><strong>Change</strong>. Select a new Self and start over with that Sin track.</li>
+<li><strong>Change</strong>. Select a new Self and start over with a new story.</li>
 </ul>
 </div>
 <br>
@@ -125,15 +130,6 @@ Pick one:
 ### Playing the Self
 
 Here's the general idea.
-
-#### Special attention
-
-Maybe I don't even need this.
-
-#### Character Ideas
-
-- Bob the Smarfer.
-- Judy the Vrimbler.
 
 </div>
 
