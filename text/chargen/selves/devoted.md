@@ -47,9 +47,9 @@
 You belong to a close knit community. The group abides a rigorous collection of tenants: a set of beliefs, guidelines, creeds, or even unspoken principles. Adherence to- and enforcement of- those principles is fundamental to all the people in the community.
 
 What are the three most important rules? You don't need to know them to start playing. Just write them down the moment you realize what they are.
-1. <span style="blank"></span><span style="blank"></span><span style="blank"></span>
-2. <span style="blank"></span><span style="blank"></span><span style="blank"></span>
-3. <span style="blank"></span><span style="blank"></span><span style="blank"></span>
+1. <span class="blank"></span><span class="blank"></span><span class="blank"></span>
+2. <span class="blank"></span><span class="blank"></span><span class="blank"></span>
+3. <span class="blank"></span><span class="blank"></span><span class="blank"></span>
 
 You cannot choose Depravity for your Downtime activity. Instead, you get an activity called Confession. Play it like a normal Downtime scene in which you admit to breaking a rule, thinking about breaking a rule, or you rat out another member for one of the same. Afterward, you may offload as many Burdens and Afflictions as you want onto the group.
 
