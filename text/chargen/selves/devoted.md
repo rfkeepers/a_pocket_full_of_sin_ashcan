@@ -17,15 +17,17 @@
   <dd>rattlesnake, raven, ogre, apple, hound, fox, peacock, rat, steam engine</dd>
   <dt>Never once accused of</dt>
   <dd>abundant intellect, pacifism, moderation, over-exertion, fidelity</dd>
-  <details>
-  <summary>
-  <dt style="display: inline;">Your sin feels like</dt>
-  <p class="subtext">(optional. content warning: visceral descriptions, body horror)</p>
-  </summary>
-  <dd>
-  It's eating me oh god someone help please help me it's eating me it's eating me; The faerie lights from will-o-wisps beckons me to the pitched waters; I, the old poplar tree, bearing strange fruits, tugging at my limbs as they swing in the summer breeze; It has seven legs and four mouths and is always howling
-  </dd>
-  </details>
+  <dt>Your sin feels like</dt>
+  <dd>its eating a way out of you, dragging across the ground in circles, a dread summer breeze, four mouths always howling</dd>
+  <!-- <details> -->
+  <!-- <summary> -->
+  <!-- <dt style="display: inline;">Your sin feels like</dt> -->
+  <!-- <p class="subtext">(optional. content warning: visceral descriptions, body horror)</p> -->
+  <!-- </summary> -->
+  <!-- <dd> -->
+  <!-- It's eating me oh god someone help please help me it's eating me it's eating me; The faerie lights from will-o-wisps beckons me to the pitched waters; I, the old poplar tree, bearing strange fruits, tugging at my limbs as they swing in the summer breeze; It has seven legs and four mouths and is always howling -->
+  <!-- </dd> -->
+  <!-- </details> -->
 </dl>
 <br>
 

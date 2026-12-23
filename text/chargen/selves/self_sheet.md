@@ -17,15 +17,17 @@
   <dd>wild rose, rattlesnake, raven, honeypot, ogre, apple, hound, cherub, fox, peacock, rat, songbird, steam engine</dd>
   <dt>Never once accused of</dt>
   <dd>generosity, abundant intellect, pacifism, honesty, moderation, over-exertion, fidelity, murder</dd>
-  <details>
-  <summary>
-  <dt style="display: inline;">Your sin feels like</dt>
-  <p class="subtext">(optional. content warning: visceral descriptions, body horror)</p>
-  </summary>
-  <dd>
-  tbd for each self
-  </dd>
-  </details>
+  <dt>Your sin feels like</dt>
+  <dd></dd>
+  <!-- <details> -->
+  <!-- <summary> -->
+  <!-- <dt style="display: inline;">Your sin feels like</dt> -->
+  <!-- <p class="subtext">(optional. content warning: visceral descriptions, body horror)</p> -->
+  <!-- </summary> -->
+  <!-- <dd> -->
+  <!-- tbd for each self -->
+  <!-- </dd> -->
+  <!-- </details> -->
 </dl>
 <br>
 

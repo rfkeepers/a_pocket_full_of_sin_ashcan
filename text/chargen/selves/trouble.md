@@ -19,15 +19,17 @@
   <dd>wild rose, rattlesnake, raven, mouse, honeypot, old hound, fox, songbird</dd>
   <dt>Never once accused of</dt>
   <dd>chivalry, pacifism, honesty, moderation, selflessness, fidelity, murder</dd>
-  <details>
-  <summary>
-  <dt style="display: inline;">Your sin feels like</dt>
-  <p class="subtext">(optional. content warning: visceral descriptions, body horror)</p>
-  </summary>
-  <dd>
-  A throat full of cotton; I cannot see what drags me along by the chains around my wrists; Those hands constantly grope to hold down my limbs; Ice hangs from blackened fingers, too cold to flex
-  </dd>
-  </details>
+  <dt>Your sin feels like</dt>
+  <dd>a throat full of cotton, chains writhing around your belly, ice hanging from fingertips, a rope you must not release</dd>
+  <!-- <details> -->
+  <!-- <summary> -->
+  <!-- <dt style="display: inline;">Your sin feels like</dt> -->
+  <!-- <p class="subtext">(optional. content warning: visceral descriptions, body horror)</p> -->
+  <!-- </summary> -->
+  <!-- <dd> -->
+  <!-- A throat full of cotton; I cannot see what drags me along by the chains around my wrists; Those hands constantly grope to hold down my limbs; Ice hangs from blackened fingers, too cold to flex -->
+  <!-- </dd> -->
+  <!-- </details> -->
 </dl>
 <br>
 
