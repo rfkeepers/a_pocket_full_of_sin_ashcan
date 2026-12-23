@@ -181,6 +181,10 @@ dt::after {
   content: ":";
 }
 
+.reward dt::after {
+  content: "";
+}
+
 dd {
   margin-left: 8px;
   padding-bottom: 8px;

@@ -44,7 +44,7 @@
 
 ## Plays
 
-####  Support group
+####  Strictures
 
 You belong to a close knit community. The group abides a rigorous collection of tenants: a set of beliefs, guidelines, creeds, or even unspoken principles. Adherence to- and enforcement of- those principles is fundamental to all the people in the community.
 
@@ -53,11 +53,13 @@ What are the three most important rules? You don't need to know them to start pl
 2. <span class="blank"></span><span class="blank"></span><span class="blank"></span>
 3. <span class="blank"></span><span class="blank"></span><span class="blank"></span>
 
-You cannot choose Depravity for your Downtime activity. Instead, you get an activity called Confession. Play it like a normal Downtime scene in which you admit to breaking a rule, thinking about breaking a rule, or you rat out another member for one of the same. Afterward, you may offload as many Burdens and Afflictions as you want onto the group.
+####  It takes a village
 
-Your community can manage up to five Burdens. Each Burden taken represents some infraction either by or against a person from the group. Paint a picture for the table. Was anyone harmed? Has it caused you to lose territory or tarnish credibility? Or perhaps the reverse? What lingering feelings still threaten the group, like an ever thinning sheet of ice beneath to brace their steps.
+You cannot engage in Depravity for your Downtime activity. Instead, you can elect to have Confession. Conduct a scene in which you admit to breaking a rule, thinking about breaking a rule, or where you rat out another member for one of the same. Afterward, you may offload as many Burdens and Afflictions from your sheet as you want onto the group.
 
-Taking a sixth Burden will overwhelm the whole of the group. First, instead of describing how the group gained that burden, say what incident turned the community to action. Second, every Affliction you've given up to the community is loosed upon the world. Guide the table in painting a scene for each one, and its effects upon the city. Third, erase one if your group's rules. It no longer holds. Replace it with something else. Finally, erase all of the group's Afflictions and Burdens.
+Your community can manage up to five Burdens. Each Burden taken represents some infraction either by or against a person from the group. Paint a picture for the table. Was anyone harmed? Has it caused you to lose territory or tarnish credibility? Or perhaps the reverse? What lingering feelings still threaten the group, like an ever thinning sheet of ice beneath their steps.
+
+Taking a sixth Burden will overwhelm the whole of the group, and they will turn to action against that which has harmed them. Through this act, every Affliction you've given up to the community is set loose. Guide the table in painting a scene for each one's appearance and its effects upon the city. At the end of the scene, erase one of your strictures. The community may never again claim it as part of their identity. Finally, erase all of the group's Afflictions and Burdens.
 
 ## Your Story
 
@@ -73,10 +75,10 @@ Select no more than two of the three choices.
   <dt>󰄱 <span class="blank"></span> was once part of my community. Why did you leave?</dt>
   <dd>Binding: I can never <strong>Lay bare my heart</strong> to you, or <strong>admit my wicked actions to you</strong></dd>
   <br>
-  <dt>󰄱 <span class="blank"></span> is the kind of person we warn each other about. What is the warning? Why do you deserve my suspicion?</dt>
+  <dt>󰄱 <span class="blank"></span> is the kind of person our beliefs warn us about. What is the warning? Why do you deserve my suspicion?</dt>
   <dd>Binding: I can never <strong>offer you inclusion</strong> or <strong>take a fall for you</strong></dd>
   <br>
-  <dt>󰄱 <span class="blank"></span> belongs to a community with conflicting beliefs. What do our groups fight over? What do we fight over?</dt>
+  <dt>󰄱 <span class="blank"></span> belongs to a different community whose beliefs conflict with our own. What do our groups fight over? What do you and I fight over?</dt>
   <dd>Binding: Whenever I <strong>Take the Temperature</strong>, I must ask you "Where are you vulnerable to me? Where are you open, and where are you guarded?"</dd>
 </dl>
 </div>
@@ -88,7 +90,8 @@ Introduce your attachments:
 - <span class="blank"></span>, your closest friend in all the community.
 
 <div class="reward">
-  Hold a <code>Change of Mind</code>.
+Hold a <code>Change of Mind</code>.<br>
+Mark a second Anchor.
 </div>
 
 <header-divider>⓶</header-divider>
@@ -101,16 +104,19 @@ Hold a <code>Change of Beliefs</code> and a <code>Change of Mind</code>.
 </div>
 
 <header-divider>⓷</header-divider>
-Your community is changing. New or modulated ideas are taking hold in their words and deeds. Mark one of your rules. Why are people reconsidering it's importance or interpretation?
+Choose one:
+- Your community contracts dissident ideas like an infection. New perceptions take hold in their words and deeds. Mark one of your strictures. It's foundation erodes, and will continue to falter. Do you try to topple it over or to fix the foundation?
+- Your community chafes against its antagonists. Every disagreement is an insult. Mark one of your strictures. It burns bright, an incendiary beacon which guides by flame. Do you stoke the fire, or try to stifle the heat?
 
 <div class="reward">
-Hold a <code>Change of Heart</code> and a <code>Change of Mind</code>.
+Hold a <code>Change of Heart</code> and a <code>Change of Mind</code>.<br>
+Mark a third Anchor.
 </div>
 
 <header-divider>⓸</header-divider>
 Choose one:
-- An Affliction has found some way into the group. Perhaps their weakness offered it entry. Or perhaps the community gave birth to some new infection as a product of their own wants.
-- Some outside group or person calls claim to a valuable thing possessed by your community. What is it: territory, influence, people, or sacred item? How do you prevent them from taking it?
+- A terrible Affliction slithers its way into your community. Perhaps weakness offered it entry. Perhaps you all summoned it by the incantation of a hundred fervent conversations whispered behind closed doors. Or perhaps the community gave birth to some altogether new incarnation; a creature born to heed the collective yearning. What is it, and how do you welcome it?
+- Someone comes calling claim to a precious thing possessed by your community. What is it: territory, influence, a person, or sacred item? Perhaps the right say that you're a community at all? Do you hand it over, or do you fight back?
 
 <div class="reward">
 Hold a <code>Change of Beliefs</code> and a <code>Change of Mind</code>.
@@ -118,17 +124,19 @@ Hold a <code>Change of Beliefs</code> and a <code>Change of Mind</code>.
 
 <header-divider>⓹</header-divider>
 Choose one:
-- You have transgressed against the community. What is your punishment? Who serves it to you?
-- Your leaders are failing you all. They cannot understand the new ideas- or they are impotent against your antagonists- and would sooner let the community crack than do what it takes to hold together.
+- You transgress against the community and it's strictures. What pushed you to such extremes? What is your punishment, and who in the community serves it to you?
+- Your leaders have failed you all. They cannot fathom the new ideas, are powerless or unwilling to punish those who harm the community from within, or fumble impotently against your antagonists. They would sooner let the community crack than take the measures required to hold it together. Do you lend them your support, or unseat them from power?
+
+Take one of your strictures, prefer one that's marked, and reword it. Change either the meaning or the context to make it fallible or unenforcable, but don't change the message itself.
 
 <div class="reward">
 Hold a <code>Change of Heart</code> and a <code>Change of Mind</code>.
 </div>
 
 <header-divider>⓺</header-divider>
-Your community is failing. The supports splinter and threaten to fall through altogether. Choose one:
-- Lead the community back to its roots. Repair what you can. Cut out what you cannot.
-- Accept the schism and leave. Do you abandon community altogether? Or have you started something anew?
+Your community fails. The old strictures splinter, the center cannot hold. Choose one:
+- Lead the community back to its foundation. Repair what you can. Cut out what you cannot.
+- Accept the schism and leave. Do you abandon the hope of community altogether? Or are you building a new community all your own?
 
 <div class="reward">
 Pick one:
@@ -146,11 +154,13 @@ Pick one:
 
 ### Playing Devoted
 
-Pick Devoted if you want to follow the people of a community more than an individual. Your character is defined by their adherence to, or belief in, the strictures of the group. What position you take within that group isn't important. In fact, you shouldn't set yourself up as a person of importance. You're one of the many (however many of you there are) that take part in your group. You don't choose its values, you merely live them.
+Pick Devoted if the turmoils within a community- the ways they crash and rebound like waves against their creeds, how they shape and reshape their identity through consensus and dissent- fascinate you more than the story of a single person.
 
-What counts as a community remains up to your wants. A denomination, gang, union, mafia, cult, or workforce are all obvious choices. Locality can bind people just as well: a particular school, neighborhood, orphanage, or apartment complex. Anything boundary wherein people can band together is a ripe option.
+The position your character takes up inside the group isn't important. In fact, you shouldn't make yourself a person of critical importance or leadership. You are one among a collective, and you don't choose their values, you merely live them.
 
-Don't overlook smaller groups, either. Although you'll have to squint at some of the story beats, this playbook can work just as well for intimate relationships like families, partners in crime, scientific research groups, or even the most simple group of friends.
+What counts as a community is left up to you. Any denomination, gang, union, mafia, cult, or workforce are all obvious choices. Locality also makes for an effective binder: schools, neighborhoods, orphanages, prisons, or apartment complexes. Go big; why not the whole city itself? Any boundary wherein people can band together.
+
+Don't overlook small institutions, either. You may have to squint at some of the story beats, but this playbook can work just as well for intimate relationships like families, partners in crime, scientific research groups, or even the most simple grouping of friends or associates.
 
 </div>
 

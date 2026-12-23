@@ -8,10 +8,10 @@ Basic plays are your basic tools for taking action and changing the situation. T
 When you **survey your surroundings**, roll. On any hit, ask the MC questions and they'll answer truthfully. On 2, ask 2. On 1, ask at least 1; you can ask a second question after, if you're willing to let the MC act in response.
 
 - _What’s coming this way or has its eye on me?_
-- _What’s valuable here that we haven't yet found?_
-- _What's wrong with this place?_
+- _What’s hiding or being hidden from us?_
+- _What is wrong with this place?_
 - _What here rouses my personal interest?_
-- _If I trusted my gut to take me a step closer to `X`, where would I go?_
+- _If I trusted my gut to take me closer to `X`, where would I go?_
 
 On a miss, ask the MC what goes wrong. They might have you choose 1 anyway, but prepare for the worst.
 <!---->

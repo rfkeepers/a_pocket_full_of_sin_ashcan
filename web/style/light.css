@@ -23,5 +23,7 @@
 
     --sb-icon-color: #E9E5E4;
 
-    --code-inline-bg: #E9E5E4;
+    /* --code-inline-bg: #E9E5E4; */
+    --code-inline-bg: #67818B;
+    --code-inline-text: #F6EBE2;
 }

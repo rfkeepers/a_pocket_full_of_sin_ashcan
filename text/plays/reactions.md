@@ -77,7 +77,8 @@ Once per session, the first time that you **realize a moment of unfettered delig
 - Clear a burden.
 - Change your anchors.
 - Lock or unlock a binding.
-- Step towards `Grounded`.
+- Remove three marks of `Hesitation`.
+
 <!---->
 <!-- <div class="burden"> -->
 <!---->
@@ -93,7 +94,8 @@ Once per session, the first time that you **avert your eyes, whimper in dread, o
 - Mark a burden.
 - Increase instability by `3`.
 - Add a second constraint to a binding that only has one.
-- Step towards `Adrift`.
+- Mark three Plays with `Hesitation`.
+
 <!---->
 <!-- <div class="burden"> -->
 <!---->

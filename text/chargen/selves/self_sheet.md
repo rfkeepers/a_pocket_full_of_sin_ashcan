@@ -81,7 +81,8 @@ Introduce your attachments:
 - <span class="blank"></span>, who is...
 
 <div class="reward">
-  Hold a <code>Change of Mind</code>.
+Hold a <code>Change of Mind</code>.<br>
+Mark a second Anchor.
 </div>
 
 <header-divider>⓶</header-divider>
@@ -95,7 +96,8 @@ Hold a <code>Change of Beliefs</code> and a <code>Change of Mind</code>.
 The problem begins to affect your life in real ways. It follows you into the pocket, where you thought you were safe.
 
 <div class="reward">
-Hold a <code>Change of Heart</code> and a <code>Change of Mind</code>.
+Hold a <code>Change of Heart</code> and a <code>Change of Mind</code>.<br>
+Mark a third Anchor.
 </div>
 
 <header-divider>⓸</header-divider>
