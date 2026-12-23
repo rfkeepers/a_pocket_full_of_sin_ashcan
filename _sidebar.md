@@ -44,11 +44,16 @@
   - [Exorcism](/text/downtime/exorcism.md)
   - [Endure](/text/downtime/endure.md)
 
-- Character Creation
-  - [Player characters](/text/chargen/basics.md)
-  <!-- - [Creating a Character](/text/playbooks/creating-a-character.md) -->
-  - [Selves](/text/chargen/selves/self_sheet.md)
-  - [Egos](/text/chargen/egos/ego_sheet.md)
+- Player Characters
+  - [Creation](/text/chargen/creation.md)
+  - Selves
+    - [About](/text/chargen/selves/about.md)
+    - [Devoted](/text/chargen/selves/devoted.md)
+    - [Trouble](/text/chargen/selves/trouble.md)
+  - Egos
+    - [About](/text/chargen/egos/about.md)
+    - [Knight](/text/chargen/egos/knight.md)
+    - [Monster](/text/chargen/egos/monster.md)
 
 - Meta
   - [Credits](/text/meta/credits.md)

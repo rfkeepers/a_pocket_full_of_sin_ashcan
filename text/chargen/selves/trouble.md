@@ -14,7 +14,7 @@
   <dt>Presentation</dt>
   <dd>manly, feminine, a bit of both, not much of either, as I see fit, elsewise</dd>
   <dt>Cut of your jib</dt>
-  <dd>pampered-plump, work-ravaged, silk-smooth, weather-stained, cadaver-walking, citizen-untamed</dd>
+  <dd>work-ravaged, silk-smooth, weather-stained, cadaver-walking, citizen-untamed</dd>
   <dt>Mien</dt>
   <dd>wild rose, rattlesnake, raven, mouse, honeypot, old hound, fox, songbird</dd>
   <dt>Never once accused of</dt>
@@ -25,7 +25,7 @@
   <p class="subtext">(optional. content warning: visceral descriptions, body horror)</p>
   </summary>
   <dd>
-  A throat full of cotton; I cannot see what drags me along by the chains around my wrists; Those hands constantly fumble to hold down my limbs; Ice hangs from blackened fingers, too cold to flex
+  A throat full of cotton; I cannot see what drags me along by the chains around my wrists; Those hands constantly grope to hold down my limbs; Ice hangs from blackened fingers, too cold to flex
   </dd>
   </details>
 </dl>
@@ -34,10 +34,10 @@
 ## Anchors
 
 <ul class="anchor-list">
-  <li class="anchor-li">Toss a problem into someone else's lap</li>
+  <li class="anchor-li">Toss a problem into another person's lap</li>
   <li class="anchor-li">Reward someone for helping you out</li>
+  <li class="anchor-li">Push someone away for getting too close</li>
   <li class="anchor-li">Hamstring a nuisance</li>
-  <li class="anchor-li">Suffer no one to spill info that exposes you</li>
   <li class="anchor-li">Fight your way out of discomfort or fear</li>
 </ul>
 <br>
@@ -63,14 +63,14 @@ Select no more than two of the three choices.
 
 <div class="reward">
 <dl>
-  <dt>󰄱 <span class="blank"></span> has pulled you out of a couple scrapes or has taken a fall to protect you. Why were they willing to help you?</dt>
-  <dd>Binding: You can never <strong>toss a problem into their lap</strong>.</dd>
+  <dt>󰄱 <span class="blank"></span> has pulled me out of a couple scrapes or has taken a fall to protect me. Why were you willing to help me?</dt>
+  <dd>Binding: I can never <strong>toss a problem into your lap</strong>.</dd>
   <br>
-  <dt>󰄱 <span class="blank"></span> bears marks of some troubled history all their own. Have they opened up to you about their past?</dt>
-  <dd>Binding: Whenever you <strong>Take the Temperature</strong>, you must ask them "what do you intend to do?" or "what are you keeping hidden?"</dd>
+  <dt>󰄱 <span class="blank"></span> bears marks of a troubled history all your own. Have you opened up to me about your past?</dt>
+  <dd>Binding: Whenever I <strong>Take the temperature</strong>, I must ask you "what do you intend to do?" or "what are you keeping hidden?"</dd>
   <br>
-  <dt>󰄱 is too clean. They should keep away from me. That would be best for both of us.<span class="blank"></span></dt>
-  <dd>Binding: You can never <strong>Catch Their Eye</strong>.</dd>
+  <dt>󰄱 is too clean. You should keep away from me. That would be best for both of us.<span class="blank"></span></dt>
+  <dd>Binding: I can never <strong>Catch your eye</strong>.</dd>
 </dl>
 </div>
 

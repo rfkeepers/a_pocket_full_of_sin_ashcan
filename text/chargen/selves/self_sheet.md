@@ -62,13 +62,13 @@ Select no more than two of the three choices.
 <div class="reward">
 <dl>
   <dt>󰄱 <span class="blank"></span></dt>
-  <dd>Binding: You...<strong></strong></dd>
+  <dd>Binding: I...<strong></strong></dd>
   <br>
   <dt>󰄱 <span class="blank"></span></dt>
-  <dd>Binding: You...<strong></strong></dd>
+  <dd>Binding: I...<strong></strong></dd>
   <br>
   <dt>󰄱 <span class="blank"></span></dt>
-  <dd>Binding: You...<strong></strong></dd>
+  <dd>Binding: I...<strong></strong></dd>
 </dl>
 </div>
 
