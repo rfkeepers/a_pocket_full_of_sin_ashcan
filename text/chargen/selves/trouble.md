@@ -46,13 +46,13 @@
 
 ## Plays
 
-####  Here be dragons
+####  Slip out between the walls
 
 When you **escape into the unformed space of the pocket**, into subliminal or abyssal depths beneath and behind the well formed things, roll.
 
-The first time you make this play, each player- starting with yourself- names an affliction: yours, theirs, or the pocket's. All of which may lurk in these inscrutable deeps.
+The first time you make this play, each player- starting with yourself- names an Affliction: yours, theirs, or the pocket's. All of which may lurk in these inscrutable deeps.
 
-On a hit, tell the MC what you're looking for: a place, an experience, a secret, a person, etc.  They'll put it somewhere accessible. On a 1, something has your scent. The MC will put you somewhere accessible to it. On a miss, here be dragons.
+On a hit, tell the MC what you're looking for: a place, an experience, a secret, a person, etc.  They'll put it somewhere accessible. On a 1, something has your scent. The MC will put you somewhere accessible to it. On a miss, prepare for the worst.
 
 ## Your Story
 
@@ -115,7 +115,7 @@ Hold a <code>Change of Beliefs</code> and a <code>Change of Mind</code>.
 <header-divider>⓹</header-divider>
 Your hunter is everywhere you go. Around corners and in shadows. Inside your home waiting for you to return, and outside it, peering in. They invade your dreams. They follow you into pockets, the one place you thought they could never reach you. 
 
-Write your hunter on your sheet as an affliction. Unlike your other afflictions, you are not allowed to Exorcise them at Downtime.
+Write your hunter on your sheet as an Affliction. Unlike your other Afflictions, you are not allowed to Exorcise them at Downtime.
 
 <div class="reward">
 Hold a <code>Change of Heart</code> and a <code>Change of Mind</code>.

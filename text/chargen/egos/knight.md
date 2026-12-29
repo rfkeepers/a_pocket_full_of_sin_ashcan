@@ -113,7 +113,7 @@ _Chivalry in times of peace is fine and good for all. Yet what value brings a br
 
 Some affliction or monstrosity within the pocket grows to tremendous size. From this moment on it will rampage through the pocket: reducing buildings to rubble, instilling terror with its very nearness, making unreasonable demands for sacrifice, covetously protecting places of great value, and such other ill deeds.
 
-Should you fail to slay it before you leave the pocket, it will assuredly destroy that person's mind. But should someone else slay it in your stead then your claim to a position of honorable knighthood will be challenged, and you'll take a new affliction for your weakness.
+Should you fail to slay it before you leave the pocket, it will assuredly destroy that person's mind. But should someone else slay it in your stead then your claim to a position of honorable knighthood will be challenged, and you'll take a new Affliction for your weakness.
 
 <br>
 

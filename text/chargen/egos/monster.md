@@ -49,7 +49,7 @@ When you **see the good in someone**, first pause play and decide, along with th
 When you **allow someone to take their feelings out on you**, roll. _They_ pick the outcomes, not you. On 2, they pick two from:
 - They forget themselves and let down their guard. Do you lose yourself and retaliate, or do you comfort them?
 - They exhaust themselves of some emotion. They'll tell you which one. You may Bind them to you, if you want.
-- An affliction reveals itself. Dare you risk the opportunity and seize the horrid thing?
+- An Affliction reveals itself. Dare you risk the opportunity and seize the horrid thing?
 - You **draw them out**, they'll tell you the effect. Ask them for a promise and they must agree to it.
 
 On 1, they pick two from above, or one above and one from below. On a miss they only pick one from below, and though you believed you could entertain them this one favor they've struck at an aching nerve within you. You must lash out in response- at them, at someone else, or at yourself.
@@ -60,14 +60,29 @@ On 1, they pick two from above, or one above and one from below. On a miss they 
 
 ####  My hands still know this damned work
 
-When you would **Quarrel or Fracas**, don't roll, just take 2. In fact, if you're the one starting shit then no altercation begins. Make one unsparing motion and end the trouble right out. Say what you do: kill someone, break them to pieces, render them helpless, or something else. The MC will tell you what follows.
+When you set concerns aside and **do what needs to be done** with the cruel detachment of an experienced practitioner, roll. On 2 you do exactly what you must, unerring and unflinching. On 1 the act is fraught, brutal, or terrifying. Either way, pick what you do:
+- I break `X` entirely.
+- I cow or intimidate `X`.
+- I seize `X` for myself.
+- I condemn or punish `X`.
+- I take the hurt meant for `X` upon myself.
+
+And how you do it:
+- I'm quick. It happens before anyone has a moment to think.
+- I'm cold. No one can say that I took pleasure from the act.
+- I'm driven and unflinching. My conviction leaves a lingering uneasiness.
+- I'm pained. It's obvious that this hurts me.
+- I'm smiling. This delights me somehow.
+- Something else; you decide.
+
+On a miss, you hesitate and hold back, or you press on and take `Hesitant` after you do it. No matter which you choose the worst is yet to come, ask the MC what.
 
 ####  Eat the flesh, drink the blood
 
 When you **get a taste of someone's body**, roll. On any hit, pick one. On 2, pick another, but only the first part of it.
 - Take `Confident`, their body imparts strength and sustenance; _they look at you with fear now, like how one looks at a prowling wolf._
 - Learn something secret about them, even if they wouldn't know it themselves; _mark a Burden._
-- Transmit something to them: urges, memories, afflictions, promises, or something else; _they transmit something to you, ask them what._
+- Transmit something to them: urges, memories, Afflictions, promises, or something else; _they transmit something to you, ask them what._
 - Leave a mark on their body, what is it, and how messy? _They bear that mark shamefully, take `Hesitant`._
 - Bind them to you; _they choose a binding of yours and lock it, then they choose one of their own bindings and break it._
 
@@ -91,6 +106,6 @@ Your wants are overtaken with abominable urges:
 
 Each time you slake one of your urges, erase one of your burdens. Only after you've erased three will you return to your normal self again.
 
-While in this monstrous state you may not take on additional burdens. You may not use any Psychic Power, either. Should you leave the pocket before you relieve yourself of these urges, you'll return to your true self as normal, but the thing you became is now loose inside of you somewhere; give yourself a new affliction in its likeness.
+While in this monstrous state you may not take on additional burdens. You may not use any Psychic Power, either. Should you leave the pocket before you relieve yourself of these urges, you'll return to your true self as normal, but the thing you became is now loose inside of you somewhere; give yourself a new Affliction in its likeness.
 
 ---

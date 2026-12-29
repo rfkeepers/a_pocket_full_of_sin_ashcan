@@ -37,13 +37,13 @@ Since they're only for you their format looks a bit different from the other pla
   <dt>Employ the rules</dt>
   <dd>Give them a Burden or clear one. Increase or decrease Instability. Bind them to someone. Change one of their Seemings. Invoke an Affliction.</dd>
   <dt>Show the pocket change</dt>
-  <dd>Introduce someone or something to the scene. Distort the setting, the figments within it, or the characters' perception of either. Unleash the pocket's and players' afflictions.</dd>
+  <dd>Introduce someone or something to the scene. Distort the setting, the figments within it, or the characters' perception of either. Unleash the pocket's and players' Afflictions.</dd>
   <dt>Train the spotlight on someone</dt>
   <dd>Say who, clarify what's going on around them, and ask what they do. Making sure everyone gets to play is one of your obligations. Under Hollow Hills says, "it’s okay to let the same player make two plays in a row, but if they’re about to make a third, turn to someone else". It's a good rule here, too.</dd>
   <dt>Foreshadow or manifest consequences</dt>
   <dd>Set events into motion, put a weight on the precipice of tumbling down, or dangle a sword from a thread. Always tell the players what you've done and what it portends, but avoid saying when. Anything you've foreshadowed can be called back into play as a future play, so long as the players have not resolved it already.</dd>
   <dt>Let the player(s) decide</dt>
-  <dd>You can defer any of your plays to the players. Don't let them choose the play, that's still on you, but you can make them describe the result: "describe X", "tell us how the pocket space warps in response", "say what chain of events your actions have started", "which of your afflictions claws its way out from your heart, and what havoc does it wreak?"</dd>
+  <dd>You can defer any of your plays to the players. Don't let them choose the play, that's still on you, but you can make them describe the result: "describe X", "tell us how the pocket space warps in response", "say what chain of events your actions have started", "which of your Afflictions claws its way out from your heart, and what havoc does it wreak?"</dd>
 </dl>
 
 ## What you must do

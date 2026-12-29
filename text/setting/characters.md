@@ -4,7 +4,7 @@ We call all the actors in play "characters". What's an actor? Anyone who takes t
 
 These following terms will help us describe two boundaries: who is in control, and what are they in control of?
 
-Most often you'll see the text use generic terms like "someone", "anyone", "person", and so on. These are all interchangeable with "a character"; not only for people, but afflictions, monsters, horrors, and so on. If you see a specific term used (ex: "affliction"), it was invoked intentionally and the rule only apply to that kind of character.
+Most often you'll see the text use generic terms like "someone", "anyone", "person", and so on. These are all interchangeable with "a character"; not only for people, but afflictions, monsters, horrors, and so on. If you see a specific term used (ex: "Affliction"), it was invoked intentionally and the rule only apply to that kind of character.
 
 ## Players
 
