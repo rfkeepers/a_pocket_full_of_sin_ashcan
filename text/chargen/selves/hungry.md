@@ -44,15 +44,15 @@
 
 ## Plays
 
-#### 󰩏 Slake the hunger
+####  Slake the hunger
 
 When you **indulge in a locus within the pocket**- an emotion, memory, experience, inebriation, sensation, or anything else- a minority means you suck the locus entirely dry of that thing, thereby removing its presence from the pocket entirely. If you have a majority, you get to choose: moderate yourself and leave some of it behind, or remove three marks of `Hesitant`. If a unanimity, both, as you'd like. 
 
-Any Visitor who indulges alongside you gets to vote for free (ie: it does not detract from their total votes). You cannot **Bottle it up** and **Sup on their iniquity** (even as a voter), in the same pocket. That constraint does not apply to Visitors who are indulging alongside you.
+Any Visitor who indulges alongside you gets to vote for free (ie: it does not detract from their total votes). You cannot both **Slake your hunger** and **Sup on their iniquity** (even as a voter), in the same pocket. That constraint does not apply to Visitors who are indulging alongside you.
 
 #### Insatiable
 
-Anytime you leave a pocket without **Slaking the hunger** you feel weak, as if you're wasting away. Take five marks of `Hesitant`.
+Anytime you leave a pocket without **Slaking your hunger** you feel weak, as if you're wasting away. Take five marks of `Hesitant`.
 
 After you **Slake the hunger**, for the remainder of your time in that pocket you feel high as a kite. Regardless of how much Hesitance you have marked on your plays- even if you're currently too hesitant to use a play- all of your plays are `Confident`, and you cannot take any further Hesitation.
 

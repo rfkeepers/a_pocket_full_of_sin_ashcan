@@ -1,4 +1,4 @@
-# 󰩏 Psychic Powers
+#  Psychic Powers
 
 Psychic pockets isolate themselves from the rest of the world by nature. Hidden and vulnerable behind the veil of consciousness. You, the player, trespassing in these inviolable spaces, gain a remarkable power over them: you get to affect change.
 
@@ -10,7 +10,7 @@ Every character gets the opportunity to push against pocket reality; to shape an
 
 ## Identifying psychic powers
 
-All psychic power plays are marked with a 󰩏 in their name, and all rules constraining psychic powers apply to them equally. A play that asks for a vote, but does not have the icon, is not a psychic power. A play that has the icon, but does not ask for a vote, is still a psychic power.
+All psychic power plays are marked with a  in their name, and all rules constraining psychic powers apply to them equally. A play that asks for a vote, but does not have the icon, is not a psychic power. A play that has the icon, but does not ask for a vote, is still a psychic power.
 
 ## Invoking a psychic power
 
@@ -53,34 +53,34 @@ Figments, bound within the same warp and weft as all the rest of the pocket, can
 ---
 ## Powers
 
-### 󰩏 Give them the notion
+###  Give them the notion
 
 When you **introduce something new to the pocket**- whether a figment, memory, idea, pain, joy, or anything else- a majority means it arrives in the pocket exactly as you want. If you have unanimity, name something else it brings with it or say how the pocket reacts to its presence. If a minority, it's here, but something went wrong: you've introduced something stunted, warped, or sickly.  Ask or tell the table what.
 
 ---
-### 󰩏 Run someone off
+###  Run someone off
 
 When you **expel something from the pocket**- whether a figment, memory, idea, pain, joy, or anything else- a majority means it's gone, removed from the pocket entirely. If you have unanimity, name something else it takes with it or say how the pocket fills the gap in its absence. If a minority, it's gone, but it leaves something behind in its wake; ask or tell the table what.
 
 ---
-### 󰩏 Set things to rights
+###  Set things to rights
 
 When you **settle, soothe, or repair the pocket** in an effort to patch up its deteriorating stability, a unanimity reduces instability to the next lowest die and sets the current instability to 1. A majority reduces instability equal to the pips on the next lowest die (ex: if instability is currently at d8, reduce it by 6; if at d10, reduce it by 8).  On a minority, roll that die and reduce instability by the result.
 
 ---
-### 󰩏 Sup on their iniquity
+###  Sup on their iniquity
 
 When you **consume the sin of the pocket**, increase your Sin by 1. Anyone who votes in favor of this power partakes in the meal and increases their Sin by 1. Regardless of the count of votes, you consume all sin in this pocket, devoured and bellied by yourself and your fellow sin eaters. This power can only be used once per pocket.
 
 Sin is the weight of wrongdoing by a soul. The tally of unpaid tolls, not the guilt of conscience itself. The former can be removed without affecting the latter, and vice versa.
 
 ---
-### 󰩏 Leave your troubles at the door
+###  Leave your troubles at the door
 
 When you **relieve yourself of your burdens within the pocket**, on unanimity you can remove two from your sheet.  On a majority, one. No matter the outcome, you can remove yet one more by transferring it to another player's character.
 
 ---
-### 󰩏 Work a little magic
+###  Work a little magic
 
 When you **work a little act of power all your own**, say what you're doing and what effects you expect it to produce. Before calling for a vote, make sure all players- including the MC- understand what you're doing and agree with its plausibility. Next, go around the table and ask every other player what could possibly go wrong. Finally, vote.
 

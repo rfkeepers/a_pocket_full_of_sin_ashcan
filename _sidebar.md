@@ -25,7 +25,7 @@
   - [Basic](/text/plays/basic.md)
   - [ Reactions](/text/plays/reactions.md)
   - [ Instability](/text/plays/instability.md)
-  - [󰩏 Powers](/text/plays/psychic_powers.md)
+  - [ Powers](/text/plays/psychic_powers.md)
 
 - The Seven Course Meal
   - [About](/text/seven_course_meal/about.md)
@@ -50,6 +50,7 @@
     - [About](/text/chargen/selves/about.md)
     - [Devoted](/text/chargen/selves/devoted.md)
     - [Trouble](/text/chargen/selves/trouble.md)
+    - [Hungry](/text/chargen/selves/hungry.md)
   - Egos
     - [About](/text/chargen/egos/about.md)
     - [Knight](/text/chargen/egos/knight.md)

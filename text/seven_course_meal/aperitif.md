@@ -38,7 +38,7 @@ Besides, what is a nice dinner without a drink ahead of the main course?
   <dt>Oaked mead</dt>
   <dd>You are the forest and the ferns and the moss. A thousand thousand thousand bees, beetles and worms splinter and spread your dismembered fibers. All the world contains one of your myriad flecks. You are in the weave, and the weave is in you.
 
-  You may trade in one of your two 󰩏 votes to turn any `Miss` into a `2`, or the opposite.</dd>
+  You may trade in one of your two  votes to turn any `Miss` into a `2`, or the opposite.</dd>
 </dl>
 
 ---
