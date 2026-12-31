@@ -17,8 +17,8 @@
   <dd>rattlesnake, raven, ogre, apple, hound, fox, peacock, rat, steam engine</dd>
   <dt>Never once accused of</dt>
   <dd>abundant intellect, pacifism, moderation, over-exertion, fidelity</dd>
-  <dt>Your sin feels like</dt>
-  <dd>its eating a way out of you, dragging across the ground in circles, a dread summer breeze, four mouths always howling</dd>
+  <dt>The sin you carry feels like</dt>
+  <dd>its eating its way out of you, dragging something across the ground in circles, a dread summer breeze, four mouths always howling</dd>
   <!-- <details> -->
   <!-- <summary> -->
   <!-- <dt style="display: inline;">Your sin feels like</dt> -->
@@ -44,7 +44,7 @@
 
 ## Plays
 
-####  Strictures
+#### Strictures
 
 You belong to a close knit community. The group abides a rigorous collection of tenants: a set of beliefs, guidelines, creeds, or even unspoken principles. Adherence to- and enforcement of- those principles is fundamental to all the people in the community.
 
@@ -53,7 +53,7 @@ What are the three most important rules? You don't need to know them to start pl
 2. <span class="blank"></span><span class="blank"></span><span class="blank"></span>
 3. <span class="blank"></span><span class="blank"></span><span class="blank"></span>
 
-####  It takes a village
+#### It takes a village
 
 You cannot engage in Depravity for your Downtime activity. Instead, you can elect to have Confession. Conduct a scene in which you admit to breaking a rule, thinking about breaking a rule, or where you rat out another member for one of the same. Afterward, you may offload as many Burdens and Afflictions from your sheet as you want onto the group.
 

@@ -11,7 +11,7 @@ All reaction plays are marked with a  in the name, and all rules affecting re
 ---
 ###  Take the temperature
 
-When you **get a read on the people here**, even with just a glance, even at a distance, roll. On a hit, ask two questions. On 2, ask a third. For each question, name the character you're asking about. Their player will answer you.
+When you **get a read on the people here**, even with just a glance, even at a distance, roll. For each question, first name the character you're asking about, then ask the question. On any hit, ask two questions. On 2, ask a third.
 
 - _What do you intend to do, and how far are you prepared to go?_
 - _Where are you open to me? Where are you vulnerable, and where are you guarded?_

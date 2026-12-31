@@ -19,7 +19,7 @@
   <dd>wild rose, rattlesnake, raven, mouse, honeypot, old hound, fox, songbird</dd>
   <dt>Never once accused of</dt>
   <dd>chivalry, pacifism, honesty, moderation, selflessness, fidelity, murder</dd>
-  <dt>Your sin feels like</dt>
+  <dt>The sin you carry feels like</dt>
   <dd>a throat full of cotton, chains writhing around your belly, ice hanging from fingertips, a rope you must never release</dd>
   <!-- <details> -->
   <!-- <summary> -->
@@ -46,13 +46,13 @@
 
 ## Plays
 
-####  Slip out between the walls
+#### Slip out between the walls
 
 When you **escape into the unformed space of the pocket**, into subliminal or abyssal depths beneath and behind the well formed things, roll.
 
 The first time you make this play, each player- starting with yourself- names an Affliction: yours, theirs, or the pocket's. All of which may lurk in these inscrutable deeps.
 
-On a hit, tell the MC what you're looking for: a place, an experience, a secret, a person, etc.  They'll put it somewhere accessible. On a 1, something has your scent. The MC will put you somewhere accessible to it. On a miss, prepare for the worst.
+On any hit, tell the MC what you're looking for: a place, an experience, a secret, a person, etc.  They'll put it somewhere accessible. On a 1, something has your scent. The MC will put you somewhere accessible to it. On a miss, prepare for the worst.
 
 ## Your Story
 

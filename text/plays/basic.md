@@ -27,7 +27,7 @@ On a miss, ask the MC what goes wrong. They might have you choose 1 anyway, but 
 ---
 ### Draw them out
 
-When you **try to draw someone out,** roll.  On 2 say, _"I do draw you out, by doing `X`. What’s the effect?"_ On 1, ask their player, _"what could I do to draw you out?  What would be the effect?"_.  Whether you do as they suggest is up to you. On a miss, ask them what went wrong? You may still draw them out, but prepare for the worst.
+When you **try to draw someone out,** roll.  On 2 say, _"I do draw you out, by doing `X`. What’s the effect?"_ On 1, say what you want to draw out of them then ask, _"what could I do to draw you out?  What would be the effect?"_.  Whether you do as they suggest is up to you. On a miss, ask them what went wrong? You may still draw them out, but prepare for the worst.
 
 <!-- <div class="burden"> -->
 <!---->

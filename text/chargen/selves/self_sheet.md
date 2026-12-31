@@ -12,12 +12,12 @@
   <dt>Presentation</dt>
   <dd>manly, feminine, a bit of both, not much of either, as I see fit, elsewise</dd>
   <dt>Cut of your jib</dt>
-  <dd>pampered-plump, work-ravaged, silk-smooth, weather-stained, cadaver-walking, citizen-untamed</dd>
+  <dd>pampered-plump, work-ravaged, silk-smooth, weather-stained, cadaver-walking, citizen-untamed, lost-stranger</dd>
   <dt>Mien</dt>
   <dd>wild rose, rattlesnake, raven, honeypot, ogre, apple, hound, cherub, fox, peacock, rat, songbird, steam engine</dd>
   <dt>Never once accused of</dt>
   <dd>generosity, abundant intellect, pacifism, honesty, moderation, over-exertion, fidelity, murder</dd>
-  <dt>Your sin feels like</dt>
+  <dt>The sin you carry feels like</dt>
   <dd></dd>
   <!-- <details> -->
   <!-- <summary> -->
@@ -44,11 +44,11 @@
 
 ## Plays
 
-####  Compose a template
+#### Compose a template
 
 **When you create a character sheet template,** roll.  On 2, the sheet is complete and ready for you to start working on individual playbooks. On 1, you could go ahead and call it done, but you'll spend a lot of time fixing up all the little things when you inevitably change your mind.  On a miss, there's still so much to do.
 
-####  Think up a playbook
+#### Think up a playbook
 
 **When you conjure up a playbook,** roll.  On 2, you come up with something that both matches the theme and has interesting mechanics. On 1, it either matches the theme or has interesting mechanics, pick one.  On a miss, it's not working out. Scrap it and start over again.
 

@@ -24,11 +24,11 @@
 
 <anchors-grounded>
 
-- _They'll forget I was even here._
+- Do what you want believing no one is paying attention.
 - Let them past your guard.
 - Make them more important than you.
+- Overdo it just to get noticed.
 - Punish them for ignoring you.
-- Raise a racket and demand attention.
 
 </anchors-grounded>
 
@@ -36,12 +36,12 @@
 
 #### I'll be right behind you!
 
-When you **linger behind and let everyone else walk off** while they assume you've tagged along with them, roll. On 2, pick two. On 1, pick one. On a miss, pick one anyway, and the MC will tell you how it goes bad.
+When you **linger behind** while you let everyone else walk off believing you're tagging along behind them, roll. On 2, pick two. On 1, pick one. On a miss, the MC gets to pick one for you.
 - _I wander until I'm lost, where do I end up?_
 - _I poke around to see what there is to find, what's here?_
 - <i>Someone else finds me, it's</i> <span class="blank"></span>.
 - <i>They left</i> <span class="blank"></span> <i>here, right out in the open. How foolish.</i>
-- _I have a moment to relax, and am `Grounded`_.
+- _I overhear something to pique my interest; who is talking, what do they say?_
 
 #### To be somebody for a day
 
@@ -50,16 +50,6 @@ When you disguise yourself as someone else, someone whom another person (your co
 - This moment wasn't enough. It will never be enough, and your consort will come to you time and time again to plead for another.
 - You played your part too well, falling into feelings for your consort all your own. Bind yourself to them.
 On a miss your consort doesn't appreciate the ruse; or they do, yet they still turn you down. Or maybe they give in and go along with it, doing their best to believe, when all the while both of you know it isn't real, nor could it ever be.
-
-<!-- #### These alleys hear all your whispered secrets -->
-<!---->
-<!-- When you **sink into the background**, slipping behind the lights into the liminal space between the props and the backdrop, roll. On 2, pick two. On 1, pick one. On a miss, maybe the MC lets you pick one anyway, but no matter: the background is all impossible angles and malconnected sequence, and in short order you've gotten lost in it - you're trapped in this space until another character finds you and **Draws You Out**. -->
-<!---->
-<!-- - _I overhear something to pique my interest; who is talking, what do they say?_ -->
-<!-- - _I'm safe, protected by whatever is in front of me, and cannot be reached._ -->
-<!-- - _I see someone from a new angle and learn of their secret heart and nature. Who?_ -->
-<!-- - _From this vantage I can see how this was all set up: what's real, what's fake, and what's facsimile._ -->
-<!-- - _Secretly, I witness something terribly important happen; what? And what does it portend?_ -->
 
 #### Little more than a shadow
 

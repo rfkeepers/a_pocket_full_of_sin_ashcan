@@ -24,11 +24,11 @@
 
 <anchors-grounded>
 
+- Blurt out an uncouth observation.
 - Prioritize their happiness before your own.
+- Meddle in other people's affairs.
 - Speak truth to power.
-- Meddle in affairs that aren't your own.
 - Swallow your emotions and play the part.
-- Succumb to emotion and lash out.
 
 </anchors-grounded>
 
@@ -37,11 +37,10 @@
 
 ####  Bouffon
 
-When you **lay bare the truths** which people around you would rather avoid or keep hidden, roll. On any hit you leave no room for anyone to retaliate or censor you without others turning against them. On 2, pick two. On 1, pick one. On a miss, you've stepped over a line and all the ire has turned to you instead of them. Prepare for the worst.
-- The
-- The
-- The
-- **Draw them out** as if you rolled a 1.
+When you **make a mockery of the truth** which people around you would rather avoid or keep hidden, roll. On any hit, pick one. On 2, you **Draw them out** or Bind them to you. On a miss, you've stepped over a line and all the ire has turned to you instead of them. Prepare for the worst.
+- You leave no room for anyone to retaliate or censor you without others turning against them.
+- You make the whole ordeal mirthful and merry.
+- 
 
 ####  Send in the clowns
 
