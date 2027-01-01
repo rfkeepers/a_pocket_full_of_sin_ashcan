@@ -38,7 +38,7 @@
   <li class="anchor-li">Dissect whatever you don't understand</li>
   <li class="anchor-li">Make them buy your knowledge</li>
   <li class="anchor-li">Opportunistically correct any incorrectness</li>
-  <li class="anchor-li">Get closer to someone as a means to study them</li>
+  <li class="anchor-li">Get closer to someone as a means to use them</li>
 </ul>
 <br>
 
@@ -76,7 +76,7 @@ Select no more than two of the three choices.
   <dt>󰄱 <span class="blank"></span> is a good candidate for study, and I'd like to experiment on them. What about them piques my interest so?</dt>
   <dd>Binding: I...<strong></strong></dd>
   <br>
-  <dt>󰄱 <span class="blank"></span> is blind to the value that comes from a rigorous pursuit of truth. What about their objection is actually thrown at the way I treat rigor and pursuit, not at science as a whole?</dt>
+  <dt>󰄱 <span class="blank"></span> is deaf to the virtue of the rigorous pursuit of truth. Or is that true? Could their accusations be thrown at me, not at science as a whole?</dt>
   <dd>Binding: I...<strong></strong></dd>
   <br>
   <dt>󰄱 <span class="blank"></span> would prefer to wrap a blindfold over their eyes to preserve an incorrect belief than to accept the challenge of practical scrutiny. What belief to do they cling to so desperately?</dt>
@@ -86,9 +86,9 @@ Select no more than two of the three choices.
 
 <header-divider>⓵</header-divider>
 Introduce your attachments:
-- <span class="blank"></span>, who is...
-- <span class="blank"></span>, who is...
-- <span class="blank"></span>, who is...
+- <span class="blank"></span> always attempts to devalue my research. Are they my peer or my rival?
+- <span class="blank"></span> always champions my efforts, though they have no power to legitimize my work. Are they my mentor or my underling?
+- <span class="blank"></span> always has some valuable advice or lead for me to pursue. Are they a disgraced crackpot or a secret connection?
 
 <div class="reward">
 Hold a <code>Change of Mind</code>.<br>
@@ -96,14 +96,14 @@ Mark a second Anchor.
 </div>
 
 <header-divider>⓶</header-divider>
-Your situation gets complicated. Who or what in your life is affected?  
+Put forth your first theory to (choose one) your peers, your rivals, a council of your superiors, the authorities. Detail this theory in full. It is, most unfortunately, going to get shot down or tossed out. Possibly along with your reputation.
 
 <div class="reward">
 Hold a <code>Change of Beliefs</code> and a <code>Change of Mind</code>.
 </div>
 
 <header-divider>⓷</header-divider>
-The problem begins to affect your life in real ways. It follows you into the pocket, where you thought you were safe.
+Word gets out, to either the greater public or your funding benefactor, about your ill-received theory. They're furious. Likely by the outlandish theory itself, though the way you went about conducting the work may have something to do with their ire. What is their retaliation? Are you (choose one) discredited, attacked, ignored, or defunded?
 
 <div class="reward">
 Hold a <code>Change of Heart</code> and a <code>Change of Mind</code>.<br>
@@ -111,21 +111,27 @@ Mark a third Anchor.
 </div>
 
 <header-divider>⓸</header-divider>
-A momentary reprieve. The problem abates or fades into the background for some time. What burden or danger are you free of?
+Your work has continued unabated, spurred on by ardor and zeal alone until, finally, a breakthrough! What have you managed to discover, create, or prove? Who is the first person you show it to?
 
 <div class="reward">
 Hold a <code>Change of Beliefs</code> and a <code>Change of Mind</code>.
 </div>
 
 <header-divider>⓹</header-divider>
-What power is offered to a little mote of dust like yourself? None. Truly. You are the miserable focus of the universe.
+Choose one:
+- Catastrophe! Your success has somehow broken free of your containment. A secret revealed, a contaminant unleashed, a creature loosed, or some other collateral. The damage is beyond your capacity to fix. Where, or to whom, do you turn to?
+- Tragedy! Your discovery has been stolen out from your very own workspace. The whole of the place was left in a thrashed and confused mess, no doubt. Which of your attachments were left behind by the thieves, to die, if not already dead?
+- Acclaim! You have returned to your peers triumphant! A spotlight that is sure to find you honored in the annals of history. In what beneficial ways does this change your city? And, equally, what unintended consequences now also endanger or harm the people here?
 
 <div class="reward">
 Hold a <code>Change of Heart</code> and a <code>Change of Mind</code>.
 </div>
 
 <header-divider>⓺</header-divider>
-It's over. How has your life changed?  What have you become?
+Choose one:
+- Scorned by the people. Disavowed by your superiors. Placed on trial. All punishment for the truths you've uncovered and the damage wrought from opening pandora's box. Who still comes to your defense, despite all that has happened? What is the verdict, at the end of it all?
+- Sin. You've never liked the word. If you ever did believe in such a concept. And maybe you did as much, in time long since passed. That choice, as a person who has always stuck to their commitments, never gave you any hesitation in the past. Now is no better of a moment to turn back. However, it is true, you've loosed new evils on the world since then. Perhaps you can attempt atonement. With or without the sin.
+- You have become as Icarus, in his great zenith of flight towards Apollo's chariot. Even now, as your feathers singe and the wax melts, you cannot halt. It is not a question of how far you will take yourself. That answer you already know. It's merely a question of when. Where has your hubris led you? And whose loving warnings are the last you'll ignore?
 
 <div class="reward">
 Pick one:
