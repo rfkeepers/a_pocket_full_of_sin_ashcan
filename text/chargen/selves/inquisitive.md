@@ -147,9 +147,13 @@ Pick one:
 
 <div class="explainer">
 
-### Playing the Self
+### Playing Inquisitive
 
-Here's the general idea.
+Inquisitives embody, by the traditional read, the mad, driven scientists of the early american era. The qualifications for "science" in that day display wild and playful takes on the practice. Without doubt the hardworking investigators of pure theory and discovery, those mathematicians and physicists and chemists unveiling the first traces of trails through anarchic conjecture, they led us all toward more practical future applications. You are welcome to play someone so noble- the premiere charter of psychic physics, perhaps- if so inclined.
+
+American "science" in the gilded age was rarely a pure pursuit. Political and social corruption washes over the country in swarms. Commercialization and commoditization draw eager inventors away from research and towards the application of known truths. The siren song of the almighty dollar compels entrepreneurs and con artists alike towards ignoble institutions, and con artists promising proof of the supernatural are as bountiful as the many funders desperate to see that truth proven.
+
+Where might you fit into all of this? What are you trying to prove, and to whom? Does a schematic float in your head, a way to sell some practical utility of that psychic space? Do you mean to prove those con artists wrong, or are you seeking to be the first of their ilk with tangible evidence? Perhaps you are an explorer and simply seek to trespass into one of the few remaining untraveled spaces on this earth, propelled by that markedly scientific obsession, absent of ethical concern, all to say that you, like so many across history, were the first to do it.
 
 </div>
 
