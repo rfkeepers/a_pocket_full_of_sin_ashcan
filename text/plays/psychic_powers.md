@@ -72,6 +72,8 @@ When you **settle, soothe, or repair the pocket** in an effort to patch up its d
 
 When you **consume the sin of the pocket**, increase your Sin by 1. Anyone who votes in favor of this power partakes in the meal and increases their Sin by 1. Regardless of the count of votes, you consume all sin in this pocket, devoured and bellied by yourself and your fellow sin eaters. This power can only be used once per pocket.
 
+When following the guidance in other plays, treat voting on this power as equal to its usage. That is, if the play says something must or cannot happen when you use this power, that rule applies whether you used the power yourself or merely voted on it.
+
 Sin is the weight of wrongdoing by a soul. The tally of unpaid tolls, not the guilt of conscience itself. The former can be removed without affecting the latter, and vice versa.
 
 ---

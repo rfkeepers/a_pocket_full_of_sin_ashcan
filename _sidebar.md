@@ -49,8 +49,10 @@
   - Selves
     - [About](/text/chargen/selves/about.md)
     - [Devoted](/text/chargen/selves/devoted.md)
+    - [Inquisitive](/text/chargen/selves/inquisitive.md)
     - [Trouble](/text/chargen/selves/trouble.md)
     - [Hungry](/text/chargen/selves/hungry.md)
+    - [Fanciful](/text/chargen/selves/fanciful.md)
   - Egos
     - [About](/text/chargen/egos/about.md)
     - [Knight](/text/chargen/egos/knight.md)
